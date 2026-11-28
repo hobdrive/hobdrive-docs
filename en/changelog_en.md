@@ -1,3 +1,27 @@
+- v1.9.28 (draft)
+  - Vehicle Monitoring checks sensors while hobDrive receives readings. It includes built-in temperature, fuel trim and tire pressure checks, along with configurable templates for speed, charging voltage and tire pressure by vehicle load.
+  - Create rules for numeric sensors with trigger and recovery thresholds and delays. Set different limits for road type, season, vehicle load or engine state. Choose a persistent warning, a pop-up or a history-only entry, and set the alert sound.
+  - Diagnostics now links to active warnings and monitoring history. The history records sensor alerts and active and pending ECU codes. Open a sensor alert to see the readings, limits, duration and how it ended. On Android and iOS, pop-ups can arrive as system notifications while the app is in the background and still receiving data.
+  - Set a polling interval for each monitoring rule. Monitoring can poll faster when a reading crosses its limit.
+  - Clearing monitoring warnings keeps the event history. Copied and shared vehicle profiles no longer reuse the original vehicle's monitoring identity.
+  - The First setup guide helps connect an OBD adapter, choose a vehicle profile, check live readings and select a fuel consumption method at idle. You can skip steps and revisit them from Settings. Cloud uploads are optional.
+  - Read the VIN over OBD or enter it manually. Offline decoding helps you find a suitable profile in the catalog. The saved VIN is available in vehicle settings.
+  - A diagnostic recording includes the available chart data from before you tapped Record. The cursor shows the nearest sample, and you can configure sample dots and smoothing. Longer gaps in the data are visible on the chart. Chart axes now use readable grid intervals when zooming.
+  - Wi-Fi connection settings on Android and iOS explain how to join the adapter network, suggest its gateway address when available and validate the IP address and port before saving. Android avoids automatic reconnect attempts while Wi-Fi is disconnected.
+  - The Control center now links directly to fueling, event and trip history. Improved paging, long titles and landscape positioning on Android and iOS. On Android, the system Back button closes the open Control center.
+  - Fuel consumption calibration moved to the actions menu. Maintenance plans and reminders stay available when switching connection profiles, for example from Engine to ABS.
+  - In advanced ECU settings, import or paste a custom ECU XML file, save a draft, apply it and reconnect, or reopen the previous version for recovery.
+  - Fixed opening and closing the screen editor on iOS, scrolling its screen list and selecting the current section again. The layout XML viewer hides Apply in export mode.
+  - ECU operations now report rejected diagnostic requests promptly instead of waiting for a timeout, and show a clearer failure message.
+  - Support is available from quick actions. Android and iOS support chats now offer voice dictation. The RuStore demo includes support chat and fault code explanations.
+  - On Android, fixed full-version restrictions remaining after successful verification of a website license.
+  - On iOS, activating a hobDrive contract enables full features, cloud access and support. Updated the app icon.
+  - Fixed short interval handling in sensors that accumulate readings. Added an optional ECU XML patch for temperature sensors that return FF.
+  - Added readings and fuel screens for Geely M797, corrected the voltage unit and prevented several readings from being calculated from truncated ECU replies. In-vehicle calibration checks are still pending.
+  - Added a JMC Delphi Diesel E3 power supply screen. Its calibrations still need comparison with a reference scanner.
+  - Added an optional experimental Opel Astra J A14NET transmission profile with fluid temperature and a raw gear code. Connection and readings still need in-vehicle verification.
+  - Added English and Russian descriptions for brake and wheel speed faults and for Geely NL3 transmission, four-wheel drive, variable valve timing and camshaft faults. Applicability to a particular control unit still needs verification.
+
 - v1.9.27 16/11/2026
   - The dashboard now has a Control center. The button in the header opens screens, frequent actions and trip intervals. Each interval shows the available distance and fuel figures. You can restore the classic bottom buttons in User Interface Settings.
   - Charts lets you compare multiple sensors live or in a recorded track. Choose a preset or build your own set, with up to three sensors in the demo and 32 in the full version.
