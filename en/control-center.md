@@ -17,7 +17,7 @@ The screenshots show the English Mac Catalyst app. On a phone, the available scr
 
 Tap the round **D** button in the gauge screen's header. The panel opens over the current readings. At the top, it shows the vehicle name and any available distance, fuel, and consumption figures for the selected interval.
 
-![Control center over the gauge screen](images/new-features/control-center.png){: width="400" }
+![Control center over the gauge screen](images/new-features/control-center.webp){: width="400" }
 
 *On narrow screens, scroll groups and intervals horizontally. Screens within a group may span several pages.*
 
@@ -60,7 +60,7 @@ The panel orders actions by how often you use them. If a command is not visible,
 
 Open **Settings → User Interface Settings**, turn off **Control center**, and go back. The setting is saved when you leave the page. The familiar bottom row returns on the gauge screen. To use the panel again, turn the same switch on and return to the gauges.
 
-![Control center switch in User Interface Settings](images/new-features/control-center-settings.png){: width="600" }
+![Control center switch in User Interface Settings](images/new-features/control-center-settings.webp){: width="600" }
 
 Switching navigation layouts does not require a new vehicle profile or new records. The manual retains classic paths through **Screens** and **Actions**, with the equivalent Control center entry points described alongside them.
 

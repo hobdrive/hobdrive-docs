@@ -1,6 +1,6 @@
 [English](README.md) | [Russian](README-ru.md) 
 
-![](logo.png)
+![](logo.webp)
 
 [hobdrive.com](http://hobdrive.com/) | [support@hobdrive.com](mailto:support@hobdrive.com)
 

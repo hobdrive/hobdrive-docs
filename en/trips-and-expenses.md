@@ -42,7 +42,7 @@ Choose **Actions → New Fueling**, **Fuel up** in the Control center, or **Add 
 
 Full-tank marks define the completed intervals used for [calibration](calibration.md). Synchronizing the current odometer at a fill-up, changing the distance factor, and adding a missing trip are separate operations.
 
-![Fill-up journal with fuel volumes, costs, and record controls](images/new-features/journal-fuelings.png){: width="400" }
+![Fill-up journal with fuel volumes, costs, and record controls](images/new-features/journal-fuelings.webp){: width="400" }
 
 *A card shows fuel volume, cost, odometer, and three consumption estimates. Expand Details to see additional fields.*
 
@@ -52,7 +52,7 @@ Choose **Actions → New Record**, **Service** in the Control center, or **Add r
 
 If the work belongs to a maintenance plan, also use [Service Intervals and Reminders](service-reminders.md), where you can mark it complete and start the next cycle.
 
-![Maintenance and other expenses in the events journal](images/new-features/journal-events.png){: width="400" }
+![Maintenance and other expenses in the events journal](images/new-features/journal-events.webp){: width="400" }
 
 ## Find, edit, or delete a record
 

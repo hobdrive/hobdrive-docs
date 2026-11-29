@@ -16,7 +16,7 @@ This repository is the HobDrive documentation/knowledge-base source.
 - Root indexes:
   - `README.md`
   - `README-ru.md`
-- Static assets live beside docs, especially `en/images/`, `ru/images/`, `logo.png`,
+- Static assets live beside docs, especially `en/images/`, `ru/images/`, `logo.webp`,
   and generated/manual PDFs.
 
 Keep Russian and English pages conceptually aligned when changing shared topics.
@@ -51,10 +51,26 @@ bundle exec jekyll s
 bundle exec jekyll b
 rake build
 rake run_dev
+rake pdf
+rake 'pdf[ru]'
+rake 'pdf[en]'
 ```
 
 `rake build` runs `bundle exec jekyll b` and then `relativize_urls`, which rewrites
 absolute internal URLs in `_site/**/*.html` to relative URLs for standalone output.
+
+`rake html` builds the same HTML without copying changelogs. `rake pdf` first runs
+that task, then prints both current manuals to `user-manual-en.pdf` and
+`user-manual-ru.pdf`, also updating their `_site/` copies. `rake 'pdf[en]'` and
+`rake 'pdf[ru]'` select one language; `build_pdf` is an alias. These tasks do not
+upload or publish. Install the pinned Node tooling with `npm ci --prefix _tools`;
+use installed Google Chrome on macOS, set `CHROME_BIN`, or install Chromium with
+`npx --prefix _tools playwright install chromium`. See `_tools/README.md`.
+
+Generate PDFs from the current HTML and WebP assets; do not maintain a separate
+manual source or hand-edit generated PDFs. Keep clickable contents and convert
+links to other articles into public documentation URLs. Check rendered pages,
+including Cyrillic text, screenshots, captions and page breaks after PDF changes.
 
 Do not edit `_site/` output directly.
 
@@ -93,6 +109,22 @@ updates to docs layout, link rewriting, or feature-page links.
   to them.
 - For screenshots and images, use existing `en/images` or `ru/images` conventions.
 - Do not add large binaries unless the user explicitly asks.
+
+## Image Compression Policy
+
+- All standalone documentation images, including screenshots, photos and the
+  logo, must be **WebP Q75**, encoded with high compression effort (method 6).
+  Do not commit PNG/JPEG/GIF copies alongside the WebP assets.
+- Convert from the original capture once. Preserve its displayed dimensions,
+  transparency and ICC profile; inspect fine text, numbers and chart lines.
+  Do not upscale images or repeatedly recompress already-approved WebP files.
+- Run `python3 _tools/webp_assets.py convert` after adding/changing images. This
+  converts the inputs, updates local references and records the encoded hashes.
+  Run `python3 _tools/webp_assets.py check` before building. `rake build` also
+  performs this check, so uncompressed or unregistered assets cannot silently
+  inflate the website or mobile packages.
+- Update image links in both language trees and rebuild `_site`; do not edit
+  generated output or leave links pointing at removed PNG/JPEG files.
 
 ## Git Hygiene
 

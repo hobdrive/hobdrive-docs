@@ -1,5 +1,5 @@
 [English](../README.md) | [Russian](../README-ru.md)
-![](../logo.png)
+![](../logo.webp)
 [hobdrive.com](http://hobdrive.com/) | [support@hobdrive.com](mailto:support@hobdrive.com)
 
 # HobDrive User's Manual
@@ -65,7 +65,7 @@ Connection options:
 - **USB** (Android, if supported by the device and adapter): select the detected USB adapter.
 - **Simulator**: for GPS-based testing without a real vehicle.
 
-![Connection settings on Android](images/manual-android/connection.png){: width="400" }
+![Connection settings on Android](images/manual-android/connection.webp){: width="400" }
 
 *ELM327 connection settings on Android (Bluetooth mode).*
 
@@ -97,7 +97,7 @@ More: [Ready-made vehicle profiles (Russian)](../ru/profiles.md), [Diagnostics f
 
 HobDrive has a set of main screens and additional screens.
 
-![HobDrive main screen on Android](images/manual-android/dashboard-main.png){: width="400" }
+![HobDrive main screen on Android](images/manual-android/dashboard-main.webp){: width="400" }
 
 Navigation works through:
 
@@ -130,14 +130,14 @@ Key sections:
 
 <table style="break-inside: avoid;">
 <tr><th>Light theme</th><th>Dark theme</th></tr>
-<tr><td><img src="images/manual-android/settings-light.png" alt="Android settings in light theme" width="290"></td><td><img src="images/manual-android/settings-dark.png" alt="Android settings in dark theme" width="290"></td></tr>
+<tr><td><img src="images/manual-android/settings-light.webp" alt="Android settings in light theme" width="290"></td><td><img src="images/manual-android/settings-dark.webp" alt="Android settings in dark theme" width="290"></td></tr>
 </table>
 
 ### Vehicle Parameters
 
 Open **Settings → Vehicle Settings** to edit the active profile. If a ready-made template exists for your model, first open the adjacent **Vehicle Profile → Load Template** entry. You can also switch, copy, delete, or share profiles there. Those actions are in profile management, not on the vehicle settings screen.
 
-![Vehicle settings on Android](images/manual-android/vehicle-settings.png){: width="400" }
+![Vehicle settings on Android](images/manual-android/vehicle-settings.webp){: width="400" }
 
 Detailed article on profiles and templates: [Ready-made vehicle profiles (Russian)](../ru/profiles.md).
 
@@ -176,7 +176,7 @@ Supported options include:
 - multiple background images in a single theme,
 - advanced readability controls such as text/value outlines that can be turned off.
 
-![User interface settings on Android](images/manual-android/appearance.png){: width="400" }
+![User interface settings on Android](images/manual-android/appearance.webp){: width="400" }
 
 ## Main and Extra Screens
 
@@ -184,7 +184,7 @@ Supported options include:
 
 This is the screen with current vehicle state while driving. All sensors are read sequentially, and reading speed depends on the performance of the ELM adapter and device. A 1-2 second delay in readings may be normal.
 
-![Main readings on Android](images/manual-android/dashboard-main.png){: width="400" }
+![Main readings on Android](images/manual-android/dashboard-main.webp){: width="400" }
 
 **Main sensors:**
 
@@ -212,7 +212,7 @@ Tapping the status popup panel in the lower-left corner shows:
 
 This screen shows the main values for the current trip or selected time interval, letting you evaluate both overall efficiency and instantaneous consumption values.
 
-![Trip computer on Android](images/manual-android/dashboard-trip.png){: width="400" }
+![Trip computer on Android](images/manual-android/dashboard-trip.webp){: width="400" }
 
 **Main metrics:**
 
@@ -229,7 +229,7 @@ This screen shows the main values for the current trip or selected time interval
 
 Tapping the **Trip** button shows available tracking intervals. When a new interval is selected, all values update to reflect stored data for that interval.
 
-![Selecting a time interval](images/manual-android/period-selector.png){: width="400" }
+![Selecting a time interval](images/manual-android/period-selector.webp){: width="400" }
 
 - **Auto Trip**: current trip. Selected automatically once the minimum ignition-off/ignition-on interval is reached, 10 minutes by default.
 - **Day**: aggregated data for today. Reset at midnight.
@@ -243,7 +243,7 @@ Manual reset is possible for **Auto Trip** and **Trip A / Trip B** modes.
 
 ### Fuel Consumption Details
 
-![Fuel consumption details on Android](images/manual-android/dashboard-consumption.png){: width="400" }
+![Fuel consumption details on Android](images/manual-android/dashboard-consumption.webp){: width="400" }
 
 This screen provides detailed information about fuel consumption:
 
@@ -259,7 +259,7 @@ Sensors highlighted in green can be fine-tuned for higher accuracy. Tapping the 
 
 ### Fuel Details
 
-![Fuel details on Android](images/manual-android/dashboard-tank.png){: width="400" }
+![Fuel details on Android](images/manual-android/dashboard-tank.webp){: width="400" }
 
 This screen shows detailed information about fuel in the tank and tank calibration.
 
@@ -293,7 +293,7 @@ The journals show compact record cards with search across the whole history, fil
 
 The separate **Service reminders** screen tracks maintenance by date, odometer, or both. You can start from presets or create custom intervals, record completed work, snooze or skip a cycle, and receive local notifications when service is due.
 
-![Service reminders on Android](images/manual-android/service-reminders.png){: width="400" }
+![Service reminders on Android](images/manual-android/service-reminders.webp){: width="400" }
 
 Step-by-step instructions: [Service Intervals and Reminders](service-reminders.md).
 
@@ -315,7 +315,7 @@ In addition to main screens, HobDrive provides extended diagnostic information.
 
 **Diagnostics Screen**: screen for diagnosing various warnings, engine errors, and their descriptions.
 
-![Diagnostics and fault codes on Android](images/manual-android/diagnostics.png){: width="400" }
+![Diagnostics and fault codes on Android](images/manual-android/diagnostics.webp){: width="400" }
 
 Tap **Monitoring** at the bottom of the screen to open rules, active warnings, and history. See [Vehicle Monitoring](monitoring.md).
 

@@ -1,0 +1,1149 @@
+{
+  "version": 1,
+  "format": "WebP",
+  "quality": 75,
+  "method": 6,
+  "lossless": false,
+  "images": [
+    {
+      "path": "en/images/developer-options.webp",
+      "source": "en/images/developer-options.png",
+      "source_bytes": 19469,
+      "bytes": 4366,
+      "width": 272,
+      "height": 271,
+      "sha256": "a1fab01c5aa819bcd8379c3533e9595ad84e6ca1ada421603ad6a0f674ca5997",
+      "source_sha256": "c8f5a0f89ff31c93047e86abbea0ed6b753b255c7c70ff822ea0dc1c72e0d940"
+    },
+    {
+      "path": "en/images/err_report.webp",
+      "source": "en/images/err_report.png",
+      "source_bytes": 21684,
+      "bytes": 7814,
+      "width": 373,
+      "height": 258,
+      "sha256": "55e95eb38da4ae59affef35fbb8a44b0d04e37b6405189f00c0be1ed5e2affc5",
+      "source_sha256": "3e7e6ffd17ef000c5f16003c493813dc14177b01413b883a81c009bcbd8e5378"
+    },
+    {
+      "path": "en/images/image01.webp",
+      "source": "en/images/image01.png",
+      "source_bytes": 105793,
+      "bytes": 10090,
+      "width": 451,
+      "height": 261,
+      "sha256": "fe3c6c665a3dd389b670d62053b676861d76680e97eb271784d6756c8edde368",
+      "source_sha256": "a8f446b8f56f6113376410851d445d8debb037bfa0b1efc82195bc3748007355"
+    },
+    {
+      "path": "en/images/image02.webp",
+      "source": "en/images/image02.png",
+      "source_bytes": 118190,
+      "bytes": 11568,
+      "width": 446,
+      "height": 262,
+      "sha256": "bec2dcf0325ef176c907c5617f3173c5c7e0d356da808e74dc7ed1daf37eaed7",
+      "source_sha256": "1c30e557bf7b894f84d0a17555de7005922f499735df929c7556e140b1d56fba"
+    },
+    {
+      "path": "en/images/image03.webp",
+      "source": "en/images/image03.png",
+      "source_bytes": 5347,
+      "bytes": 9152,
+      "width": 527,
+      "height": 308,
+      "sha256": "1ea95830c3f5f0d5bca1b4ae291df2d31a3b457301ef833a21a0b5917ff61abc",
+      "source_sha256": "0147052128f6c7bd8c2aa32578b2569d4e88675bc948eec41873c5d00f3f0b3d"
+    },
+    {
+      "path": "en/images/image04.webp",
+      "source": "en/images/image04.png",
+      "source_bytes": 5164,
+      "bytes": 8574,
+      "width": 525,
+      "height": 316,
+      "sha256": "51b336d0376c9876020d0d18dd6f2c24c1c4973542c8af43fa17c1911e437e32",
+      "source_sha256": "6627f8b3eb528e922d31e847318ec7c2f77657d97dd67d6847027232a3f9ca9d"
+    },
+    {
+      "path": "en/images/image05.webp",
+      "source": "en/images/image05.png",
+      "source_bytes": 135513,
+      "bytes": 13306,
+      "width": 535,
+      "height": 320,
+      "sha256": "972c9b68359da0538127428a464dd4d668ae3744ecfafe0d6b6539337b2d4ed2",
+      "source_sha256": "b4bdfe014e4aca17cd438dc53e2caf8bcfc14c9cc914c38fe3ffd92a460e9364"
+    },
+    {
+      "path": "en/images/image06.webp",
+      "source": "en/images/image06.jpeg",
+      "source_bytes": 109524,
+      "bytes": 24874,
+      "width": 802,
+      "height": 483,
+      "sha256": "2576d3254e89056f7a2c1f8d3d216d5d84cbd766109ac385a31953e0f06c698b",
+      "source_sha256": "f70bf8584167cb241670f33c8e2399e77220f4de9bd8ac363c63b635669bc5b9"
+    },
+    {
+      "path": "en/images/image07.webp",
+      "source": "en/images/image07.jpeg",
+      "source_bytes": 111906,
+      "bytes": 26500,
+      "width": 801,
+      "height": 479,
+      "sha256": "3ef0a8f5cbf67805d5017cde2e760777dade70cab238b7c02b801490a400a136",
+      "source_sha256": "f22c96424a8317203e156f0893de7557bf6c4388351dfdf0674db054e46dada4"
+    },
+    {
+      "path": "en/images/image08.webp",
+      "source": "en/images/image08.png",
+      "source_bytes": 109203,
+      "bytes": 11048,
+      "width": 446,
+      "height": 258,
+      "sha256": "ea565dd3ae064ec303a84b65ccba36d48ae6a3c49d50842f7d480a6cee714a80",
+      "source_sha256": "457c064989a4d5f57439f27b5a6de24b95f939efa4ad607876aef436deb35ea1"
+    },
+    {
+      "path": "en/images/image09.webp",
+      "source": "en/images/image09.jpeg",
+      "source_bytes": 113567,
+      "bytes": 26450,
+      "width": 801,
+      "height": 482,
+      "sha256": "c37d841649f4296a81e531a30197840f8a1acb1d802934e5025fc135be58da62",
+      "source_sha256": "c765da97b30607612f0c7c300d456d5a19ddf0f06ea052c938a49a0a76acceff"
+    },
+    {
+      "path": "en/images/image10.webp",
+      "source": "en/images/image10.png",
+      "source_bytes": 3097,
+      "bytes": 5606,
+      "width": 440,
+      "height": 239,
+      "sha256": "8c138de65c7a146d7a2e0ab2d69b035ee7eaabcbe1960cf0974033a261f59e7b",
+      "source_sha256": "7b2f2f4c91fa80580280082946d146b82b97e056b630091a2d5665763eb46b35"
+    },
+    {
+      "path": "en/images/image11.webp",
+      "source": "en/images/image11.jpeg",
+      "source_bytes": 126379,
+      "bytes": 30952,
+      "width": 801,
+      "height": 481,
+      "sha256": "274dd512187c2ff764e7e83afa6455ed68ccae074d0dd5a2931de08b3841020d",
+      "source_sha256": "32eead2c6d7774d370072ca92b160758f56e87cc86a9ae60f98bb2c755876609"
+    },
+    {
+      "path": "en/images/image12.webp",
+      "source": "en/images/image12.png",
+      "source_bytes": 4281,
+      "bytes": 8398,
+      "width": 447,
+      "height": 275,
+      "sha256": "6f5fc1b5555f2f20a6a8d50fba75b8146dc8dd0fb6581eeecba6723ba6222fb1",
+      "source_sha256": "6a73c2a0fc0287eec37be09927fb8c6c0082397f9721968734d5d8eaea22e2cd"
+    },
+    {
+      "path": "en/images/image13.webp",
+      "source": "en/images/image13.png",
+      "source_bytes": 4358,
+      "bytes": 6722,
+      "width": 595,
+      "height": 842,
+      "sha256": "82ef449a1ec40779b1a2f4b91b7d98340a11ad73378e365f28acfa8eacaf3605",
+      "source_sha256": "4d8e81f82b46d0f320fa5f0f1e3ffd1344aff2f7dea57b147fd9c66dee115f3d"
+    },
+    {
+      "path": "en/images/image14.webp",
+      "source": "en/images/image14.png",
+      "source_bytes": 105164,
+      "bytes": 10248,
+      "width": 444,
+      "height": 257,
+      "sha256": "c40c9e8bff087fd4dc0fbce01b2f64a761a76cb172a0933625d62dc958637d32",
+      "source_sha256": "17baa938b755ea13771b6d01e22ea47d8cfe0443d1c283c83d4f76ced4523b75"
+    },
+    {
+      "path": "en/images/image15.webp",
+      "source": "en/images/image15.jpeg",
+      "source_bytes": 112957,
+      "bytes": 29110,
+      "width": 801,
+      "height": 480,
+      "sha256": "af592a82379b183a1e526e8882dafdda3ad207317d87e2201722ade65ec0e158",
+      "source_sha256": "de872958d4ceabc812fdcfb2c1d9330557c481abb377515c2e77291094df4b8b"
+    },
+    {
+      "path": "en/images/image16.webp",
+      "source": "en/images/image16.jpeg",
+      "source_bytes": 94827,
+      "bytes": 23760,
+      "width": 800,
+      "height": 481,
+      "sha256": "4372b8810ab5c62d019459ba25c5feb0e4a2bff56b21130d566df48ecd8bfc0a",
+      "source_sha256": "1365651f2203fb48d8024dc31843359cda3b703e40c8acae5de81b444465a8cd"
+    },
+    {
+      "path": "en/images/image17.webp",
+      "source": "en/images/image17.png",
+      "source_bytes": 120579,
+      "bytes": 14340,
+      "width": 447,
+      "height": 256,
+      "sha256": "e164505d2c61a608c866e49d4c865375440d164ba287eb1cd394341547c59e9f",
+      "source_sha256": "62c10970dc1223e8138295d60b484fba816bb197daf06220df38b75e221661e7"
+    },
+    {
+      "path": "en/images/image18.webp",
+      "source": "en/images/image18.png",
+      "source_bytes": 121059,
+      "bytes": 13902,
+      "width": 445,
+      "height": 259,
+      "sha256": "1e8e3d1ef9b5fe3a54c4b65ddd07f027ba6e2ec871cc35c65cb45f083f4e84e5",
+      "source_sha256": "e9e917084304b67d0952c321f4cc85a0947e6865d70cd520d2ed47f47d07b813"
+    },
+    {
+      "path": "en/images/image19.webp",
+      "source": "en/images/image19.png",
+      "source_bytes": 6091,
+      "bytes": 9680,
+      "width": 443,
+      "height": 259,
+      "sha256": "5977d3dfe128beb4304b7213c624df5f10e066957b78a013d8c65e243c4dbe81",
+      "source_sha256": "f4156c0ace881c0ccba29651ef3d1f59f5795855f542f2fca21c124901630a5e"
+    },
+    {
+      "path": "en/images/image20.webp",
+      "source": "en/images/image20.png",
+      "source_bytes": 115625,
+      "bytes": 18588,
+      "width": 480,
+      "height": 292,
+      "sha256": "2c932b80ceba0ec331917941652c2e087786fda2978dbd997e0ece6f5a43806a",
+      "source_sha256": "bd3622eca14134fe5ab1e37c3270d6e276ad3a4f52537677de7caed49bab8209"
+    },
+    {
+      "path": "en/images/image21.webp",
+      "source": "en/images/image21.png",
+      "source_bytes": 137957,
+      "bytes": 24634,
+      "width": 480,
+      "height": 292,
+      "sha256": "ac6927e9812d1d43fcebe9379850e5102d121eb2fa7ce410985c67f4bc402a6c",
+      "source_sha256": "0831e117e47c62546339fbe9122b90687522c3c117b5c763b228850e1cc1e17a"
+    },
+    {
+      "path": "en/images/image22.webp",
+      "source": "en/images/image22.png",
+      "source_bytes": 122311,
+      "bytes": 18594,
+      "width": 480,
+      "height": 292,
+      "sha256": "d08bf6447321f9e85824d246d9fac75f99ba75dae8ffcdbc7ad537971aaf1313",
+      "source_sha256": "804f18f07d917e19e79be6866670213ab48aabb0f1bb37ff8f14dc9fe204d90a"
+    },
+    {
+      "path": "en/images/image23.webp",
+      "source": "en/images/image23.png",
+      "source_bytes": 123515,
+      "bytes": 18496,
+      "width": 480,
+      "height": 292,
+      "sha256": "23c69820b6d4c2fed3f2604fe8d4a7371ad0e6a0a2fb157d66da5931138a061a",
+      "source_sha256": "ee0035a3c69795922156a30c95d41645fa73f44ade2a43fa538dcb88b40fae2b"
+    },
+    {
+      "path": "en/images/image24.webp",
+      "source": "en/images/image24.png",
+      "source_bytes": 140162,
+      "bytes": 23590,
+      "width": 480,
+      "height": 292,
+      "sha256": "ff86595fd15ee6575d27906aa5620097e2050422e720ec38636dee27b7c9df23",
+      "source_sha256": "83d1f1003b97429046cbde5f46f0c512f564849d4ca831971726bd7f5640c9aa"
+    },
+    {
+      "path": "en/images/image25.webp",
+      "source": "en/images/image25.png",
+      "source_bytes": 88661,
+      "bytes": 7888,
+      "width": 595,
+      "height": 842,
+      "sha256": "3efdde047f302b0114d2778719c84780601709ba2a7b092cbb4a6f5fed089094",
+      "source_sha256": "8b1a76d9c8591d57d76a85e1c9ff50fee5bb3be0cc401e59817690c2fbd55ed5"
+    },
+    {
+      "path": "en/images/image26.webp",
+      "source": "en/images/image26.png",
+      "source_bytes": 92013,
+      "bytes": 8286,
+      "width": 445,
+      "height": 255,
+      "sha256": "1720a4a07af8905812d1e626f6abb0a32b3bea857f22202bcbfc4a5445ff4981",
+      "source_sha256": "5c90687dfc7d071a4976528dd89606efcae68e739e74dcf8dee7bfb8de04bd5a"
+    },
+    {
+      "path": "en/images/image27.webp",
+      "source": "en/images/image27.png",
+      "source_bytes": 98010,
+      "bytes": 9566,
+      "width": 444,
+      "height": 259,
+      "sha256": "7c832529434b03271ce2ef03d50c6f2f37b1b96249d9cf785ec30f557f8bcfdd",
+      "source_sha256": "f7e98f6b26127f4f6e360769e0890ebe1188c54cac942abf2e68517e94d1d1e1"
+    },
+    {
+      "path": "en/images/image_arrow.webp",
+      "source": "en/images/image_arrow.png",
+      "source_bytes": 46368,
+      "bytes": 4296,
+      "width": 348,
+      "height": 185,
+      "sha256": "5de84db089fcbce4f83f9663deb0b7e35d74b2f3f46a178b298a9f2510f923eb",
+      "source_sha256": "d1be0149c8faaaaed2456880fc3162372e2f2b923573efd45b28da2399762fd4"
+    },
+    {
+      "path": "en/images/manual-android/appearance.webp",
+      "source": "en/images/manual-android/appearance.png",
+      "source_bytes": 215237,
+      "bytes": 42272,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "6be483c757d2666d047a2a3dc9c7fe5339701f9ff4d47379685ef5d60516050b",
+      "source_sha256": "6c5be7390cfc6132fb35b0b9213f3309200a3a81f08ef906734c691c41e4d4f3"
+    },
+    {
+      "path": "en/images/manual-android/connection.webp",
+      "source": "en/images/manual-android/connection.png",
+      "source_bytes": 141478,
+      "bytes": 83200,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "23deea917a510d4fde42a1270303a3cb63bd50e7d39b2bc2bb84556f11cc2d7b",
+      "source_sha256": "3e6a8889a8bc8e13847c5ee4726a525694d109dcb17206851d700f06b483fd01"
+    },
+    {
+      "path": "en/images/manual-android/dashboard-consumption.webp",
+      "source": "en/images/manual-android/dashboard-consumption.png",
+      "source_bytes": 672116,
+      "bytes": 90656,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "85ac7e457c26661557a1cae1fdf4f3a46a2c335bbcb96461f9ffd7e678d9abfd",
+      "source_sha256": "66b6cacd0911fff51a03cab0cd16e536ce83b29494285a1663e304db77b0a430"
+    },
+    {
+      "path": "en/images/manual-android/dashboard-main.webp",
+      "source": "en/images/manual-android/dashboard-main.png",
+      "source_bytes": 639496,
+      "bytes": 83696,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "8d75cf74a7e52d742d9f1bdab0f869eb7235feffefa284e13bd4ce87a4483e9d",
+      "source_sha256": "46fb04229940e9ee793035ce0e6cc3e15b2cdc4a9a3d2f7491314dcc9db196e4"
+    },
+    {
+      "path": "en/images/manual-android/dashboard-tank.webp",
+      "source": "en/images/manual-android/dashboard-tank.png",
+      "source_bytes": 563624,
+      "bytes": 68852,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "300eed51bfdaee9d342bba16677e16b2e2864c5d28e64817db56aad45c4cff80",
+      "source_sha256": "876461de2f21f544d476a9fc006d116843b5be9f9c137c8a54cbb745864ece7a"
+    },
+    {
+      "path": "en/images/manual-android/dashboard-trip.webp",
+      "source": "en/images/manual-android/dashboard-trip.png",
+      "source_bytes": 638686,
+      "bytes": 92046,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "2e86be63b6713a1d7489b31bb0f308e690aa955df7a00a8704207914c5bc9919",
+      "source_sha256": "7469af200e8132eec02d556382956e7565f260bfe1bc5fd9aa841ef6fecf375d"
+    },
+    {
+      "path": "en/images/manual-android/diagnostics.webp",
+      "source": "en/images/manual-android/diagnostics.png",
+      "source_bytes": 721405,
+      "bytes": 100624,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "f99e21d808aab64d07268954dcac118743b877ba92093061db0093df0838fcf7",
+      "source_sha256": "e5b57ac1b3e7f6ca8f14903fd5e06c8f4575fac1d489287c85df85a27a05c720"
+    },
+    {
+      "path": "en/images/manual-android/fuelings.webp",
+      "source": "en/images/manual-android/fuelings.png",
+      "source_bytes": 113277,
+      "bytes": 46692,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "f9aedd442c3698cbe1d955cecaff0fee69ac671755d34dba7e30165881cf7aa7",
+      "source_sha256": "78464bd63f1997df5461aa59d1686ea56e06fa6a70743bf5f88682dcae99f684"
+    },
+    {
+      "path": "en/images/manual-android/period-selector.webp",
+      "source": "en/images/manual-android/period-selector.png",
+      "source_bytes": 271002,
+      "bytes": 41384,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "4612743d3a5fbffa1aebb127aad030e5de219e0074b29ead9d48546deabaf395",
+      "source_sha256": "1ee2162b749d628a07f0c86f45f443db593d08f6f18b97f87bf234398699cc7e"
+    },
+    {
+      "path": "en/images/manual-android/service-reminders.webp",
+      "source": "en/images/manual-android/service-reminders.png",
+      "source_bytes": 128831,
+      "bytes": 64014,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "d32e71f9ba484a961807cedcbffb3635e874c18ba84d28b7fbfc840470662d19",
+      "source_sha256": "a564ad5bf81f63444dfa5f791a8b6449ede74c62b46a2b9ee76c589eed21e0f8"
+    },
+    {
+      "path": "en/images/manual-android/settings-dark.webp",
+      "source": "en/images/manual-android/settings-dark.png",
+      "source_bytes": 88415,
+      "bytes": 39482,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "1277765919dd6c2ad0ce867c8cc083ea973fe1485b1d01bfa06aaef8ffd2f7e5",
+      "source_sha256": "3ea5072475ffe6e861b4896f421c5176d5dfd2812205114cfbc89ef8f26ce160"
+    },
+    {
+      "path": "en/images/manual-android/settings-light.webp",
+      "source": "en/images/manual-android/settings-light.png",
+      "source_bytes": 93635,
+      "bytes": 49468,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "c659eb9abe2c0e8f3fce9858f96da407ea9e89c9a9f27b2c387f7a2d86afc6bc",
+      "source_sha256": "979913eb1d82b0b77f7ed42c68c91f7b6362913559f858213cfd54447dc2d719"
+    },
+    {
+      "path": "en/images/manual-android/vehicle-settings.webp",
+      "source": "en/images/manual-android/vehicle-settings.png",
+      "source_bytes": 77936,
+      "bytes": 40226,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "a8ffba2bab80cdf67eb67c959521bc1b93fd362156bb9e478684c28f921cfcd8",
+      "source_sha256": "3df140b7dededb398ee2b9dd10b25b1a932f0b7af1fde6c39c8abaebdf7b5479"
+    },
+    {
+      "path": "en/images/monitoring/episode.webp",
+      "source": "en/images/monitoring/episode.png",
+      "source_bytes": 233810,
+      "bytes": 27234,
+      "width": 900,
+      "height": 942,
+      "sha256": "8861e3921c5eaa52cb28654f010f360b5d6f5562d1596617a7fc03a2c0f70fb1",
+      "source_sha256": "16a50e0f72186025ff652e66c444eee94576108291985d4604bcec84f31ca989"
+    },
+    {
+      "path": "en/images/monitoring/rule-mode.webp",
+      "source": "en/images/monitoring/rule-mode.png",
+      "source_bytes": 377411,
+      "bytes": 22192,
+      "width": 900,
+      "height": 1673,
+      "sha256": "91c2250800675ff26eeeca044ecd0c50b878e4ecfd5d6ff2bfd2911d2a56fb22",
+      "source_sha256": "a34a8fb00205b63cedd751852649cfb1654f151c266ae35e64e174b547c6af21"
+    },
+    {
+      "path": "en/images/monitoring/rules.webp",
+      "source": "en/images/monitoring/rules.png",
+      "source_bytes": 480744,
+      "bytes": 44868,
+      "width": 900,
+      "height": 1673,
+      "sha256": "fae1fdd88c130af4c110a1560dccdff8c378519007c920e467cfdef5aedf2da9",
+      "source_sha256": "31ac8049d88ff8a3678eb32e817e2e12a0a5eaf946d620212ba9fa0c4cef74ee"
+    },
+    {
+      "path": "en/images/new-features/calibration-distance.webp",
+      "source": "en/images/new-features/calibration-distance.png",
+      "source_bytes": 493739,
+      "bytes": 61208,
+      "width": 900,
+      "height": 1673,
+      "sha256": "244577ab86a96fe33ec81981ef582a1daa492cc58f4f042059c4985c52e0d5c0",
+      "source_sha256": "9afb2f523ea2f54809193d98427689664afcbe3b24aff1a8352e303826f2e485"
+    },
+    {
+      "path": "en/images/new-features/calibration-fuel.webp",
+      "source": "en/images/new-features/calibration-fuel.png",
+      "source_bytes": 475366,
+      "bytes": 53364,
+      "width": 900,
+      "height": 1673,
+      "sha256": "33b3ec905ed53722792d6ab0c2a84e7658e812f36641f2ab73b0392f994d4193",
+      "source_sha256": "73dc9afc9f61717f390b1e65cb08b7ea744b3308f5581fbc4505ff44b7bff24f"
+    },
+    {
+      "path": "en/images/new-features/calibration-overview.webp",
+      "source": "en/images/new-features/calibration-overview.png",
+      "source_bytes": 548053,
+      "bytes": 53664,
+      "width": 900,
+      "height": 1673,
+      "sha256": "03a39df4b5e31d4932afd1dc1bbc4ba90e67529828a1bd82b94373551d391e17",
+      "source_sha256": "dd65a586a18f2bff6a542d30cd63f96232df8122ac137b224e89f5a6c1cab2e2"
+    },
+    {
+      "path": "en/images/new-features/charts-history.webp",
+      "source": "en/images/new-features/charts-history.png",
+      "source_bytes": 541680,
+      "bytes": 21646,
+      "width": 900,
+      "height": 1673,
+      "sha256": "eb93075aba4064e6b29a36e40eb54a26f483b2188ec04c8107064cb86985db99",
+      "source_sha256": "a2af89f2b0c69c6e064672db209339b8cbe825e7289075a3a7d0f30152775a82"
+    },
+    {
+      "path": "en/images/new-features/charts-options.webp",
+      "source": "en/images/new-features/charts-options.png",
+      "source_bytes": 828782,
+      "bytes": 57772,
+      "width": 900,
+      "height": 1673,
+      "sha256": "a8428496b14253d5198a9784071dccc0d16fa0cb9635318a440c1d0688c2681f",
+      "source_sha256": "fabdf41758f45883cbf89dbcc0e09b028ef89b699d8e47b9fb085f9fc21d645c"
+    },
+    {
+      "path": "en/images/new-features/charts-recording.webp",
+      "source": "en/images/new-features/charts-recording.png",
+      "source_bytes": 415291,
+      "bytes": 27888,
+      "width": 900,
+      "height": 1673,
+      "sha256": "e868d095a7fa85648c8b8c4370efdd0fc0a89359757aba9b633e3ff0713e0782",
+      "source_sha256": "bfd5b7e6cfbea81df1f0ac52ef606eb3b16b758c05ccf3845f5de123ab41e9b0"
+    },
+    {
+      "path": "en/images/new-features/control-center-settings.webp",
+      "source": "en/images/new-features/control-center-settings.png",
+      "source_bytes": 63623,
+      "bytes": 7522,
+      "width": 900,
+      "height": 254,
+      "sha256": "f50cdd60a90691856893822c3eb5322db7ca095cec6750b14ad6fbce71a56454",
+      "source_sha256": "6ec889bf5712cfe5d38a81a725cdaa58a24393a00b24938ec34eb51d5941ae1c"
+    },
+    {
+      "path": "en/images/new-features/control-center.webp",
+      "source": "en/images/new-features/control-center.png",
+      "source_bytes": 434896,
+      "bytes": 23746,
+      "width": 900,
+      "height": 1131,
+      "sha256": "73c8a1a87b6bb38073dceb55d0e6594014c880c7fad426d2cee6488d8fe00e65",
+      "source_sha256": "7c935d4785c1512df1a161e7d5aa8ac73414fa029bedeba5d67cb754f0cdbfe2"
+    },
+    {
+      "path": "en/images/new-features/journal-events.webp",
+      "source": "en/images/new-features/journal-events.png",
+      "source_bytes": 184488,
+      "bytes": 29886,
+      "width": 750,
+      "height": 1456,
+      "sha256": "99976f60d87ad150fc26bfa52a926bc21915b9a1a4d2cf96c300e0fee86fae8c",
+      "source_sha256": "63795cc1dbba57e4bc075fee50e57786ee54681058fd47962364ccd8c145e30d"
+    },
+    {
+      "path": "en/images/new-features/journal-fuelings.webp",
+      "source": "en/images/new-features/journal-fuelings.png",
+      "source_bytes": 420654,
+      "bytes": 32394,
+      "width": 900,
+      "height": 1673,
+      "sha256": "16dc62b8358ebefab09d5495a20f29a9175b9af6961f056903d82e951b92c66a",
+      "source_sha256": "6ea766491e90d9ce65cfc998ee7db694185c1d17f519875945e3f4ed82dc5baa"
+    },
+    {
+      "path": "logo.webp",
+      "source": "logo.png",
+      "source_bytes": 6024,
+      "bytes": 3874,
+      "width": 529,
+      "height": 138,
+      "sha256": "ecee7ca0bec9de547938f5ee7290910fb344dd8e91ad8ea62ff631ba44b48df3",
+      "source_sha256": "18cc780742a9ef37b5763283c121f1840d96bfb7be9c40241258b832d14ad98d"
+    },
+    {
+      "path": "ru/images/image02.webp",
+      "source": "ru/images/image02.png",
+      "source_bytes": 149564,
+      "bytes": 26160,
+      "width": 800,
+      "height": 481,
+      "sha256": "75a95ccf33100d4b62cd289851f462aef962cbe7b845e0027180a9449d256ac8",
+      "source_sha256": "481c33ed2a96f591a98a995b933c5058b50353b28b0bf3b9cde85b031cf9495b"
+    },
+    {
+      "path": "ru/images/image03.webp",
+      "source": "ru/images/image03.png",
+      "source_bytes": 104429,
+      "bytes": 30384,
+      "width": 801,
+      "height": 478,
+      "sha256": "8ba7537d39b6ba05c7bb0ed7862406fcb9d449d1b65c1577966c4ab5cb62c486",
+      "source_sha256": "2b7a4587ccd9274ec180f6916093ff6ae3b5474ad26e4c2d08f537b5dd72af5f"
+    },
+    {
+      "path": "ru/images/image04.webp",
+      "source": "ru/images/image04.png",
+      "source_bytes": 149564,
+      "bytes": 26160,
+      "width": 800,
+      "height": 481,
+      "sha256": "75a95ccf33100d4b62cd289851f462aef962cbe7b845e0027180a9449d256ac8",
+      "source_sha256": "481c33ed2a96f591a98a995b933c5058b50353b28b0bf3b9cde85b031cf9495b"
+    },
+    {
+      "path": "ru/images/image05.webp",
+      "source": "ru/images/image05.png",
+      "source_bytes": 324101,
+      "bytes": 26500,
+      "width": 801,
+      "height": 479,
+      "sha256": "3ef0a8f5cbf67805d5017cde2e760777dade70cab238b7c02b801490a400a136",
+      "source_sha256": "f6deabaa248d1eba2e5455dd7332236d9946099153c7a4a5d7af28324ea4ffa2"
+    },
+    {
+      "path": "ru/images/image06.webp",
+      "source": "ru/images/image06.png",
+      "source_bytes": 112833,
+      "bytes": 11260,
+      "width": 453,
+      "height": 273,
+      "sha256": "69965b0a7c6aab1bdf372a2e74d7d3c01fbfa86f4bf1dd21e5a37bdf67898516",
+      "source_sha256": "da0fdd9c3b2feb05efd5806f252e924fc58fb6b1259c74e3c03258634f50afdb"
+    },
+    {
+      "path": "ru/images/image07.webp",
+      "source": "ru/images/image07.png",
+      "source_bytes": 132646,
+      "bytes": 14218,
+      "width": 455,
+      "height": 276,
+      "sha256": "5a2bb4e30068a2c805142dbbad3e1631d579d4580d2a95f3bcfce4cfdeaae5ca",
+      "source_sha256": "43ba5a18ee49c62f76ef81642b9bfb3a012010e3ff415edbfd36374430d8b686"
+    },
+    {
+      "path": "ru/images/image08.webp",
+      "source": "ru/images/image08.png",
+      "source_bytes": 8278,
+      "bytes": 8184,
+      "width": 608,
+      "height": 394,
+      "sha256": "15a05e9fc566238f747bd283a7a63c92d9ff02cfb14b265e0aa5c72a52069aeb",
+      "source_sha256": "22cea25caebf2da800823f914a5efa7b055e0b0902ac419a7d59868985d0f447"
+    },
+    {
+      "path": "ru/images/image09.webp",
+      "source": "ru/images/image09.png",
+      "source_bytes": 350863,
+      "bytes": 31456,
+      "width": 800,
+      "height": 484,
+      "sha256": "d9de0d8b13a0c463e1ea79f06a7af7194c352a7ed3ca2a3aa4934c2259251eea",
+      "source_sha256": "e9f7de21473c0d9ee394299de9bc9729ba32bf8a3e1594b2a68b87c9dfb618dd"
+    },
+    {
+      "path": "ru/images/image10.webp",
+      "source": "ru/images/image10.png",
+      "source_bytes": 4706,
+      "bytes": 9716,
+      "width": 467,
+      "height": 289,
+      "sha256": "8e66ef38871fb5d50428167ef3d6403da61f42e78f75acdb2ed3e758b9932607",
+      "source_sha256": "6ff225c08ef7cb9a2335af3e6c2ec491ac473e29a7e0fdecdeea52428bbf8348"
+    },
+    {
+      "path": "ru/images/image11.webp",
+      "source": "ru/images/image11.png",
+      "source_bytes": 170797,
+      "bytes": 22276,
+      "width": 535,
+      "height": 321,
+      "sha256": "276e0b823aea37fd6b710b1cc75bfa9498a956c6e0d80681ba65b623a7b7039d",
+      "source_sha256": "5b76ff97868626b4714999d69736bc9f850684b25ccd591911cd7bc3b98c8d05"
+    },
+    {
+      "path": "ru/images/image12.webp",
+      "source": "ru/images/image12.png",
+      "source_bytes": 314686,
+      "bytes": 31336,
+      "width": 803,
+      "height": 482,
+      "sha256": "5c3eb6250631ca32ac5c9c7cd09294e10c6c609484903292c1231edd3b61cc69",
+      "source_sha256": "179c43f326fec2b2848d1ea7419f80692dd6358936e627959d75a962c52c5a91"
+    },
+    {
+      "path": "ru/images/image13.webp",
+      "source": "ru/images/image13.png",
+      "source_bytes": 35897,
+      "bytes": 14766,
+      "width": 749,
+      "height": 400,
+      "sha256": "60b76fdf4293d6b684486b0cc338330bfa144912d3b99967fe33c54efd5914bd",
+      "source_sha256": "f55216299f0b5940fedf8c90b54988f330d3ff5a0ec4d0a28bb00091bcc23c73"
+    },
+    {
+      "path": "ru/images/image14.webp",
+      "source": "ru/images/image14.png",
+      "source_bytes": 54173,
+      "bytes": 26064,
+      "width": 921,
+      "height": 934,
+      "sha256": "b0fb69af40270ba79b7a0cf9838aeb8379e9ca8fddacbe66a2639fa1e0d626f0",
+      "source_sha256": "6a96c9a5dd9e2d91a17ce8740706be3d92cfc5aa80f25b585f20e4e2148c457f"
+    },
+    {
+      "path": "ru/images/image15.webp",
+      "source": "ru/images/image15.png",
+      "source_bytes": 58504,
+      "bytes": 32940,
+      "width": 721,
+      "height": 806,
+      "sha256": "da0dcb5b5ca53e463f6a6d278d112c51a5032c1740c02f11ce6b3fcd77f93d2a",
+      "source_sha256": "bc3b06821907126aa1c2796dd392785cdbfc3f29d1713f1e16ba8341ccbfec9c"
+    },
+    {
+      "path": "ru/images/image16.webp",
+      "source": "ru/images/image16.png",
+      "source_bytes": 170892,
+      "bytes": 16446,
+      "width": 536,
+      "height": 320,
+      "sha256": "71e1abffe5fc24ac0963dac815fa8071ade8adacbbbb99400e7605cf605111a5",
+      "source_sha256": "a532db0d5e0904cdb8683b2774835d17281bbb1c8c51393ef537d3a700ed72c2"
+    },
+    {
+      "path": "ru/images/image17.webp",
+      "source": "ru/images/image17.png",
+      "source_bytes": 121494,
+      "bytes": 19668,
+      "width": 480,
+      "height": 292,
+      "sha256": "41e85e61530656fb7bc0141fe336744625311b84c72abddcd897e1a39897e60e",
+      "source_sha256": "177b148d66f309bc5361afe393a30b717462c58fddfb4c0fe64e6530cf1aa854"
+    },
+    {
+      "path": "ru/images/image18.webp",
+      "source": "ru/images/image18.png",
+      "source_bytes": 8481,
+      "bytes": 10812,
+      "width": 480,
+      "height": 292,
+      "sha256": "31bf2d04b509e19bc66281b3fd2047d3e9825c4bdd209a3fc10247d0775f3684",
+      "source_sha256": "8aa6671e7e548b5ed7bc544a589b0195aaad7af507af6cface68472c965c8b1e"
+    },
+    {
+      "path": "ru/images/image19.webp",
+      "source": "ru/images/image19.png",
+      "source_bytes": 139570,
+      "bytes": 32986,
+      "width": 751,
+      "height": 400,
+      "sha256": "d2660a4de88ebc348552a9b8fd1ac3f31f2a9f218b9407d7ad8af3b580df6b7a",
+      "source_sha256": "946c8ed584b4a641020f11b590480e1553e5bc3aad88aec6f27aed47a20881a4"
+    },
+    {
+      "path": "ru/images/image20.webp",
+      "source": "ru/images/image20.png",
+      "source_bytes": 174598,
+      "bytes": 33716,
+      "width": 751,
+      "height": 401,
+      "sha256": "99b1289d4865367298ad22135d9b7a001392dc2184e608a58d4750f5cb971b07",
+      "source_sha256": "070e228de014f9a4c6496d78b17744f0ed387965b9fd4d3e7c9db14d80ec3beb"
+    },
+    {
+      "path": "ru/images/image21.webp",
+      "source": "ru/images/image21.png",
+      "source_bytes": 122311,
+      "bytes": 18594,
+      "width": 480,
+      "height": 292,
+      "sha256": "d08bf6447321f9e85824d246d9fac75f99ba75dae8ffcdbc7ad537971aaf1313",
+      "source_sha256": "804f18f07d917e19e79be6866670213ab48aabb0f1bb37ff8f14dc9fe204d90a"
+    },
+    {
+      "path": "ru/images/image22.webp",
+      "source": "ru/images/image22.png",
+      "source_bytes": 123515,
+      "bytes": 18496,
+      "width": 480,
+      "height": 292,
+      "sha256": "23c69820b6d4c2fed3f2604fe8d4a7371ad0e6a0a2fb157d66da5931138a061a",
+      "source_sha256": "ee0035a3c69795922156a30c95d41645fa73f44ade2a43fa538dcb88b40fae2b"
+    },
+    {
+      "path": "ru/images/image23.webp",
+      "source": "ru/images/image23.png",
+      "source_bytes": 140162,
+      "bytes": 23590,
+      "width": 480,
+      "height": 292,
+      "sha256": "ff86595fd15ee6575d27906aa5620097e2050422e720ec38636dee27b7c9df23",
+      "source_sha256": "83d1f1003b97429046cbde5f46f0c512f564849d4ca831971726bd7f5640c9aa"
+    },
+    {
+      "path": "ru/images/image24.webp",
+      "source": "ru/images/image24.png",
+      "source_bytes": 88483,
+      "bytes": 7400,
+      "width": 447,
+      "height": 272,
+      "sha256": "a366e5e5c1b054c90c709b4c1ae235edca21de41266e798c57a1f6a4302e1631",
+      "source_sha256": "30f4b5477332eea23596b9904bef513858f6d31a0f260fa4819374d5bb0cd8c5"
+    },
+    {
+      "path": "ru/images/image25.webp",
+      "source": "ru/images/image25.png",
+      "source_bytes": 88939,
+      "bytes": 7426,
+      "width": 448,
+      "height": 270,
+      "sha256": "dbab2829e36a67e43cec6df6a4b60447d487c17514b7491c4e1e6a7a6db1c041",
+      "source_sha256": "6466a5f2f65203b4109ca31f49d08ae617da3407b0151509caefa8756ade444f"
+    },
+    {
+      "path": "ru/images/image26.webp",
+      "source": "ru/images/image26.png",
+      "source_bytes": 95937,
+      "bytes": 8620,
+      "width": 447,
+      "height": 267,
+      "sha256": "7c6c39705991845bda6c44f91a64bdf424417f9cacaacb86fc9a89e9b82334ca",
+      "source_sha256": "56bcb56efdcbb9b41228825f7df5faf2056ee83d4b377abbb354c192337efd16"
+    },
+    {
+      "path": "ru/images/manual-android/appearance.webp",
+      "source": "ru/images/manual-android/appearance.png",
+      "source_bytes": 315092,
+      "bytes": 57484,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "a3c5982d6babc04374ab1fde76cd4d9c7353089685bcef67dc4ba0c5ee0d795a",
+      "source_sha256": "f33e822257997e379db01df20bf9d271c54b6b2b8a6f8a4762b75335c2667322"
+    },
+    {
+      "path": "ru/images/manual-android/connection.webp",
+      "source": "ru/images/manual-android/connection.png",
+      "source_bytes": 149326,
+      "bytes": 89026,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "6cf7c68768a8d1fa9b9aa1d11122993446dadfbe093b02dbc674b24744e070d2",
+      "source_sha256": "ea14c75c85516c7d16533dced1f147063b3e846613e077786111afba7336041a"
+    },
+    {
+      "path": "ru/images/manual-android/dashboard-consumption.webp",
+      "source": "ru/images/manual-android/dashboard-consumption.png",
+      "source_bytes": 639331,
+      "bytes": 87654,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "116447f68b8b7733feae2c903f56bebcd8eed46ec8b509e083ab64b522ec5272",
+      "source_sha256": "858b2da6efd78c7eb07900914e9380eeef7bfa9e44fa7494be98db69f917ae77"
+    },
+    {
+      "path": "ru/images/manual-android/dashboard-main.webp",
+      "source": "ru/images/manual-android/dashboard-main.png",
+      "source_bytes": 634541,
+      "bytes": 84370,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "aa9dec682d9189a4291df19b0f7029befabe54d2573f71e0641bfa93d5e74d16",
+      "source_sha256": "f98e5e1bfdc7bad0dfbd97c8831a9c4a99364da6136158da51e24c4362fe7839"
+    },
+    {
+      "path": "ru/images/manual-android/dashboard-tank.webp",
+      "source": "ru/images/manual-android/dashboard-tank.png",
+      "source_bytes": 571645,
+      "bytes": 71354,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "c746bdc7e8c928b4df7c579e424abf486a61fc8436112070ebbaee2b02253f13",
+      "source_sha256": "ad89283aa9149c646de4041080f17c976a6cbc88cab27ddfc55209a76ed57c4c"
+    },
+    {
+      "path": "ru/images/manual-android/dashboard-trip.webp",
+      "source": "ru/images/manual-android/dashboard-trip.png",
+      "source_bytes": 645488,
+      "bytes": 95690,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "3aed8f85892221a35805da8fd2cc9dba883c56f340512fcd1beaaeb53ff104e5",
+      "source_sha256": "4fc74d00b7a2cb8043d75c6ee25f8f6522fecfab45a1ca6bb56f9f64b34fa748"
+    },
+    {
+      "path": "ru/images/manual-android/diagnostics.webp",
+      "source": "ru/images/manual-android/diagnostics.png",
+      "source_bytes": 740446,
+      "bytes": 110894,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "e190369d393f1caf19ac731b0dd91e474e77341caaba7710eb46a48241f005c7",
+      "source_sha256": "2797dd4826c986758333be45972c3cece81db295976977c610cbd3589065adfa"
+    },
+    {
+      "path": "ru/images/manual-android/fuelings.webp",
+      "source": "ru/images/manual-android/fuelings.png",
+      "source_bytes": 114428,
+      "bytes": 46052,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5b93a4193ae9f2587081b37d18513ef18d260b19061f621f20e0c171e80049d7",
+      "source_sha256": "30fe28e422f89cb71514c8efd8a7fe38148519f6d74c3dffd05af1d3cd91e571"
+    },
+    {
+      "path": "ru/images/manual-android/period-selector.webp",
+      "source": "ru/images/manual-android/period-selector.png",
+      "source_bytes": 261612,
+      "bytes": 41886,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "4453b239335476d850f2e8736902b35d331af80559fef34366cc4ad0aa626c2d",
+      "source_sha256": "b28a2905827a1a97a49e9202dceaaf19312afe1d8c113fbfc56f733956e360f1"
+    },
+    {
+      "path": "ru/images/manual-android/service-reminders.webp",
+      "source": "ru/images/manual-android/service-reminders.png",
+      "source_bytes": 128049,
+      "bytes": 67092,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "7a6aafe7d12f87d6a69ae97d1396f59e200027edb7e6d3db1441e1466e1259a2",
+      "source_sha256": "ec74a10aeb70c3d5120617b7a0bcb852c48e300f5fe5a111bb607e90df61599b"
+    },
+    {
+      "path": "ru/images/manual-android/settings-dark.webp",
+      "source": "ru/images/manual-android/settings-dark.png",
+      "source_bytes": 105173,
+      "bytes": 53592,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "e3569fc9cdafedc8f75dfc789d01db92195ae00555cdabae3fcbf509fcb1551e",
+      "source_sha256": "29dd92924cd690532a1dd408dc698f5a97096e3df956046cbb002b9f8dc7c09b"
+    },
+    {
+      "path": "ru/images/manual-android/settings-light.webp",
+      "source": "ru/images/manual-android/settings-light.png",
+      "source_bytes": 110855,
+      "bytes": 68092,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "2cbcfe6a498d4635d3d00cc13849d175bd9256a8ea9eb2d5aef7431c6ff625bc",
+      "source_sha256": "e491ec674294da6004ff68301821bab0ad00d1343a8e06aad0acae8441e0fe65"
+    },
+    {
+      "path": "ru/images/manual-android/vehicle-settings.webp",
+      "source": "ru/images/manual-android/vehicle-settings.png",
+      "source_bytes": 77224,
+      "bytes": 45034,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "919ca3eeeb3901921bd5bc0b3fc1c84e1b7f4f80fa8736f5883eddfdb81674f0",
+      "source_sha256": "db5a926d787980058e5aa8ed9ec9cf45feffe56228de1c69b2d5d2aaae361fb8"
+    },
+    {
+      "path": "ru/images/monitoring/episode.webp",
+      "source": "ru/images/monitoring/episode.png",
+      "source_bytes": 89082,
+      "bytes": 48202,
+      "width": 1200,
+      "height": 1920,
+      "sha256": "19943e5a70a7f7c3251f1d35fabc9b184a3043e696912ab9038f51ac45c6e193",
+      "source_sha256": "a882bcc504eca35845f90992725a594b93558aadfdcf89c1ba85a3e0f2059445"
+    },
+    {
+      "path": "ru/images/monitoring/history-filters.webp",
+      "source": "ru/images/monitoring/history-filters.png",
+      "source_bytes": 39720,
+      "bytes": 20408,
+      "width": 1200,
+      "height": 1920,
+      "sha256": "6cf231f1ca03d411aada7a1aa244d0e71544d0781cc4c4e610a1aaf2f3fd9681",
+      "source_sha256": "163f9b44deb97cc43fb611f496e2b12fc17b2851180356eaf61b91609a7fa835"
+    },
+    {
+      "path": "ru/images/monitoring/rule-mode.webp",
+      "source": "ru/images/monitoring/rule-mode.png",
+      "source_bytes": 82708,
+      "bytes": 40940,
+      "width": 1200,
+      "height": 1920,
+      "sha256": "8d6dd59285784ed22e5c6d4d0417e5f408f955b7ee23a22ded6d21c359eb0cc8",
+      "source_sha256": "0ea747eb198bcc66a15a670c9952ba1aebd5aec5a3b8f4b1b18a5d759114c504"
+    },
+    {
+      "path": "ru/images/monitoring/rules.webp",
+      "source": "ru/images/monitoring/rules.png",
+      "source_bytes": 132899,
+      "bytes": 68014,
+      "width": 1200,
+      "height": 1920,
+      "sha256": "ec30c28db00994bbd6779cc2e14e1dc37ed4428c60ff00c6b99df500e711783c",
+      "source_sha256": "ccad57db9e4701a4abadf5444f0ceb31ee008a47188443f9295115aaf56b6450"
+    },
+    {
+      "path": "ru/images/monitoring/speed-warning.webp",
+      "source": "ru/images/monitoring/speed-warning.png",
+      "source_bytes": 692842,
+      "bytes": 92028,
+      "width": 1200,
+      "height": 1920,
+      "sha256": "b5cca7c0f196fcdbd8fade9ecd59d0da72db7a194d2d5d37e5c29a867d0c899e",
+      "source_sha256": "4f3ad3fddaa29770f3344acf88aa29686cc417d8e7ded79c50a077aaed32e4ee"
+    },
+    {
+      "path": "ru/images/new-features/calibration-distance.webp",
+      "source": "ru/images/new-features/calibration-distance.png",
+      "source_bytes": 264603,
+      "bytes": 62280,
+      "width": 858,
+      "height": 1690,
+      "sha256": "cc9e51563832dbf69a861b305dbb65253e1d56761dd52a15255af2ed21e74903",
+      "source_sha256": "4e711784d9f5e39ebe33c1fd63a870f86b3187212a5f547e0c9c330fd25febe3"
+    },
+    {
+      "path": "ru/images/new-features/calibration-fuel.webp",
+      "source": "ru/images/new-features/calibration-fuel.png",
+      "source_bytes": 233857,
+      "bytes": 50646,
+      "width": 858,
+      "height": 1690,
+      "sha256": "91370f9b779d7690a77165f92a89b352c6476d42ecb9c063c9958764ad5a6728",
+      "source_sha256": "89e43373c94734b87ce3cadbbead61ffd2213872ed30471eb0556b5910c5fc26"
+    },
+    {
+      "path": "ru/images/new-features/calibration-history.webp",
+      "source": "ru/images/new-features/calibration-history.png",
+      "source_bytes": 250782,
+      "bytes": 52052,
+      "width": 858,
+      "height": 1690,
+      "sha256": "fe3605f2181fc521c0eb07c6ca6ac0d3cd095b80e126bdedb264d14d8f36a71c",
+      "source_sha256": "2b3274560e66d66ee0df6c8facd59738f2d99e49bc03d68937f73f9a3bd93d09"
+    },
+    {
+      "path": "ru/images/new-features/calibration-overview.webp",
+      "source": "ru/images/new-features/calibration-overview.png",
+      "source_bytes": 271954,
+      "bytes": 59900,
+      "width": 858,
+      "height": 1690,
+      "sha256": "4b669fa8d50e2699a740a34ab2d6b1430b37a809ae0f71ab9674ca4f22b9bae8",
+      "source_sha256": "cb2fd55b0863affe42f41607f31a8ab0e15a5c3cff8be16000dd9ef25308f3c2"
+    },
+    {
+      "path": "ru/images/new-features/charts-history.webp",
+      "source": "ru/images/new-features/charts-history.png",
+      "source_bytes": 48902,
+      "bytes": 13086,
+      "width": 390,
+      "height": 730,
+      "sha256": "492a3c67c869260378e1f666e60c1f0d44b4fe5f9a044c6d47b3acb01390102e",
+      "source_sha256": "1bc3bf71c5ab6f9c4666f3c6724fb4e685e4e61deab48b0698a7df9b78a846bb"
+    },
+    {
+      "path": "ru/images/new-features/charts-options.webp",
+      "source": "ru/images/new-features/charts-options.png",
+      "source_bytes": 375195,
+      "bytes": 95860,
+      "width": 860,
+      "height": 1680,
+      "sha256": "6c0a7cd79cb2a32aebede7d49c49eb0ac7c60e31c08c55acf95aae9c9c2cd723",
+      "source_sha256": "ff2934c1a0c95b87ab2e1f8bb1b44baacfc26a6b42800958b995f3d9c0b9a885"
+    },
+    {
+      "path": "ru/images/new-features/charts-recording.webp",
+      "source": "ru/images/new-features/charts-recording.png",
+      "source_bytes": 182910,
+      "bytes": 43850,
+      "width": 860,
+      "height": 1680,
+      "sha256": "5cf2e49763ef0f5a077d0cae9cdb918ad35089b7ea13d72d295751f3310e6a88",
+      "source_sha256": "558757be1bf09ba67024624b14bf8b52d47da2c03e28eb7dbf67f1dd8c758e46"
+    },
+    {
+      "path": "ru/images/new-features/control-center-settings.webp",
+      "source": "ru/images/new-features/control-center-settings.png",
+      "source_bytes": 88543,
+      "bytes": 14308,
+      "width": 900,
+      "height": 527,
+      "sha256": "0ce77496cd72caba68fada7ab5f5b16b9025296ac14ee435fae7fe6e14ef2236",
+      "source_sha256": "b9793bc55326e3a268dba31c958c1db774a738b03cfa813474bf8a0e2f8fb7dd"
+    },
+    {
+      "path": "ru/images/new-features/control-center.webp",
+      "source": "ru/images/new-features/control-center.png",
+      "source_bytes": 480740,
+      "bytes": 33630,
+      "width": 858,
+      "height": 1600,
+      "sha256": "b107f8f8f302a31ae947e73f0b279b34cff283b1674ba591528f900a5819ece8",
+      "source_sha256": "7b388a40389add73a3202b3e814fe69a4e08b4d38017887317032a84b132757f"
+    },
+    {
+      "path": "ru/images/new-features/journal-events.webp",
+      "source": "ru/images/new-features/journal-events.png",
+      "source_bytes": 202030,
+      "bytes": 35016,
+      "width": 750,
+      "height": 1456,
+      "sha256": "e7d7c2e672dceea8e8a1090b53d349978a6ea80407faacb66d3b2aba66271f03",
+      "source_sha256": "dc4429c56b594500948b54ea7f055f0415cb487577d990123fb80d6e587e1f9f"
+    },
+    {
+      "path": "ru/images/new-features/journal-fuelings.webp",
+      "source": "ru/images/new-features/journal-fuelings.png",
+      "source_bytes": 216804,
+      "bytes": 35504,
+      "width": 750,
+      "height": 1456,
+      "sha256": "690661e423a37506dfb3f41a606e26805ce1e774f32252b57817c41efbbc3789",
+      "source_sha256": "51f9e3cf202d57d97710f6b8e90ee2c4a10867ee8930dfb23a4766da4f3f1c23"
+    },
+    {
+      "path": "ru/images/stats/stat1.webp",
+      "source": "ru/images/stats/stat1.png",
+      "source_bytes": 128419,
+      "bytes": 69128,
+      "width": 2010,
+      "height": 1052,
+      "sha256": "b869816788d6f7f42474f89042bf6a9b7911444f6ca3af3a32c5a7f69512db55",
+      "source_sha256": "a03ce65d9a8d2c4c2b9685d7724af88396c0ed5ca4478aa3a133a1a9f7c6d486"
+    },
+    {
+      "path": "ru/images/stats/stat2.webp",
+      "source": "ru/images/stats/stat2.png",
+      "source_bytes": 167923,
+      "bytes": 90896,
+      "width": 1948,
+      "height": 1254,
+      "sha256": "592232842e475978ee5f3a7bd8bf09de96d69ef9c59982df633e9c59172e02b2",
+      "source_sha256": "cfec855e9d2f9eb31ea310402afd169950b476934b8394c47fab8abe27a62503"
+    },
+    {
+      "path": "ru/images/stats/stat3.webp",
+      "source": "ru/images/stats/stat3.png",
+      "source_bytes": 209644,
+      "bytes": 107754,
+      "width": 1938,
+      "height": 1288,
+      "sha256": "2be231c2c39789b2cc7ab172126aae95d34594a47e46b28f6453d4c500cc5ede",
+      "source_sha256": "ae8bb73da90e1343afba3cce318bc1e878cbcf776f40f38af758648f3e070e70"
+    }
+  ]
+}

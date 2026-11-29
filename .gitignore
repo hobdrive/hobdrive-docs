@@ -2,3 +2,5 @@
 _site
 vendor/
 .bundle/
+_tools/node_modules/
+user-manual-*.pdf.tmp

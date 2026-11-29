@@ -21,7 +21,7 @@ Open **Sets** and choose a preset, such as **Engine response** or **Fuel trims**
 
 The demo version allows up to three sensors per set; the full version allows up to 32. If a larger set was saved earlier, the demo shows its first three sensors and preserves the full set.
 
-![Several sensor signals in a diagnostic recording](images/new-features/charts-recording.png){: width="400" }
+![Several sensor signals in a diagnostic recording](images/new-features/charts-recording.webp){: width="400" }
 
 *Signals in a set can share a chart or have separate charts. Time controls, pause, and recording are available at the top.*
 
@@ -62,7 +62,7 @@ When viewing a session, **Jump to marker** returns to a marked event. If recordi
 
 Go to **History**. The calendar highlights days with data. Choose a day, then a diagnostic session or an interval of ordinary track recordings. The arrows move between recorded days.
 
-![History calendar highlighting days with recordings](images/new-features/charts-history.png){: width="400" }
+![History calendar highlighting days with recordings](images/new-features/charts-history.webp){: width="400" }
 
 For ordinary tracks, the selected set matters: past readings are available only for sensors that were actually recorded. Use **Choose sensors with history** or **Only sensors with history** if the current set has no suitable data. Selecting a sensor today does not create readings for an earlier trip.
 
@@ -72,7 +72,7 @@ For ordinary tracks, the selected set matters: past readings are available only 
 
 **Fast scan mode** is available in **Chart options**. During live viewing, it focuses polling on the selected sensors. It temporarily pauses ordinary distance and fuel calculations and ordinary track recording. These resume when you leave Charts. The setting is remembered for the next time you open Charts.
 
-![Chart options for fast scan, measurement points, smoothing, and ordinary recording](images/new-features/charts-options.png){: width="400" }
+![Chart options for fast scan, measurement points, smoothing, and ordinary recording](images/new-features/charts-options.webp){: width="400" }
 
 *Check fast scan before a diagnostic measurement: it affects normal trip statistics.*
 

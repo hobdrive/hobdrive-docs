@@ -1,5 +1,5 @@
 [English](README.md) | [Russian](README-ru.md)
-![](logo.png)
+![](logo.webp)
 [hobdrive.ru](http://hobdrive.ru/) | [support@hobdrive.com](mailto:support@hobdrive.com)
 
 # Хобдрайв - Статьи и информация

@@ -12,7 +12,7 @@ On the **Diagnostics** screen, tap **Monitoring** next to the reset buttons at t
 
 The **Rules** tab shows each rule's switch, current limits, and status. **Monitoring** means readings are coming in. The card explains what the rule is waiting for when data is missing. Disabled rules appear dimmed.
 
-![Rules list with current readings and sensor status](images/monitoring/rules.png){: width="400" }
+![Rules list with current readings and sensor status](images/monitoring/rules.webp){: width="400" }
 
 ## Enable a built-in rule
 
@@ -37,7 +37,7 @@ Tap **Add mode** if the limits depend on conditions. A mode can use the road typ
 
 In the example below, the rule applies in the city in winter with a full load. A reading above 98 °C crosses the upper limit. A reading of 95 °C or below meets the recovery limit.
 
-![Conditional rule with an upper limit of 98 °C and a recovery limit of 95 °C](images/monitoring/rule-mode.png){: width="400" }
+![Conditional rule with an upper limit of 98 °C and a recovery limit of 95 °C](images/monitoring/rule-mode.webp){: width="400" }
 
 Use **Rules → Modes** to set the current road type, choose winter months or override the season, and set the vehicle load. Road type resets when the trip changes. The selected load applies until you change it.
 
@@ -77,4 +77,4 @@ Tap **Apply filters**. To see every event again, tap **Reset filters**, then **A
 
 Tap an event to see the reading, threshold, conditions that applied, duration, and how the episode ended. The sample episode below reached 140 °C against a limit of 105 °C. Its last reading of 91.88 °C and the recovery status show how the violation ended. These are simulator readings, not measurements from a real vehicle.
 
-![Completed simulator episode showing its peak, limit, and recovery](images/monitoring/episode.png){: width="400" }
+![Completed simulator episode showing its peak, limit, and recovery](images/monitoring/episode.webp){: width="400" }

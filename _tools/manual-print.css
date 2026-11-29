@@ -1,0 +1,36 @@
+@page { size: A4; margin: 16mm 17mm 19mm; }
+html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body {
+  margin: 0;
+  background: white;
+  color: #17212b;
+  font-family: Arial, "DejaVu Sans", sans-serif;
+  font-size: 10pt;
+  line-height: 1.45;
+}
+.markdown-body {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font: inherit;
+  color: inherit;
+}
+.pdf-brand { margin-bottom: 7mm; }
+.pdf-brand img { width: 45mm; height: auto; }
+h1, h2, h3, h4 { break-after: avoid; color: #17212b; }
+h1 { font-size: 25pt; line-height: 1.2; margin: 0 0 6mm; }
+h2 { font-size: 15pt; margin: 7mm 0 3mm; padding-bottom: 1.5mm; border-bottom: 1px solid #dbe2e8; }
+h3 { font-size: 12pt; margin: 5mm 0 2mm; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+ul, ol { margin-top: 0; padding-left: 6mm; }
+li { margin-bottom: 1mm; }
+a { color: #145d93; text-decoration: none; overflow-wrap: anywhere; }
+#markdown-toc { font-size: 9pt; line-height: 1.35; }
+#markdown-toc li { margin-bottom: .5mm; }
+figure { break-inside: avoid; margin: 4mm 0 5mm; text-align: center; }
+figure img { max-width: 100%; max-height: 155mm; width: auto; height: auto; object-fit: contain; }
+figcaption { font-size: 9pt; color: #536271; margin: 2mm 0 0; }
+table { border-collapse: collapse; font-size: 9pt; width: 100%; }
+th, td { padding: 2mm; border: 1px solid #dbe2e8; }
+tr { break-inside: avoid; }
+pre, code { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 9pt; }

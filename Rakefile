@@ -1,4 +1,5 @@
-load '../Rakefile'
+parent_rakefile = File.expand_path('../Rakefile', __dir__)
+load parent_rakefile if File.file?(parent_rakefile)
 
 task :upload_manuals do
     upload_yc("hd-downloads", "root/user-manual-en.pdf", "user-manual-en.pdf")
@@ -10,11 +11,33 @@ task :prep do
     sh "cp ../hobd/changelog_en ./en/changelog_en.md"
 end
 
-task :build => :prep do
+desc "Validate the WebP Q75 documentation image policy"
+task :check_images do
+    sh "python3 _tools/webp_assets.py check"
+end
+
+desc "Build HTML without refreshing changelogs"
+task :html => :check_images do
     ENV['LANG'] = 'C.UTF-8'
     ENV['LC_ALL'] = 'C.UTF-8'
     sh "bundle exec jekyll b"
     Rake::Task[:relativize_urls].invoke
+end
+
+desc "Build HTML and refresh changelogs"
+task :build => [:check_images, :prep, :html]
+
+desc "Build PDF manuals from current HTML (both languages, or pdf[en]/pdf[ru])"
+task :pdf, [:lang] do |_, args|
+    languages = args[:lang] ? [args[:lang]] : %w[en ru]
+    abort 'PDF language must be en or ru' unless (languages - %w[en ru]).empty?
+    Rake::Task[:html].invoke
+    sh 'node', '_tools/build_pdf.cjs', *languages
+end
+
+desc "Alias for pdf[en]/pdf[ru]; defaults to both manuals"
+task :build_pdf, [:lang] do |_, args|
+    Rake::Task[:pdf].invoke(args[:lang])
 end
 
 task :run_dev do

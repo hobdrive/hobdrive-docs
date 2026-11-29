@@ -17,7 +17,7 @@ In the classic interface, choose **Actions → Fuel consumption calibration**. I
 
 **Tank and remaining fuel** is a separate action. It sets the tank capacity and initial amount of fuel already consumed, which are used to estimate the fuel remaining in the tank.
 
-![Calibration overview with separate actions for distance and fuel](images/new-features/calibration-overview.png){: width="400" }
+![Calibration overview with separate actions for distance and fuel](images/new-features/calibration-overview.webp){: width="400" }
 
 *Choose whether to check distance or fuel use first.*
 
@@ -48,7 +48,7 @@ A dash beside **Calculated by hobDrive**, **hobDrive distance**, or **GPS distan
 4. If you use the selected fill-up records, compare only the complete intervals shown. Gaps between them may have been excluded.
 5. Review the proposal at the bottom, confirm that the measurements are comparable, and tap **Apply correction**. You can go back before applying it without changing the factor.
 
-![Distance correction comparing 600 km from the odometer with 570 km from hobDrive](images/new-features/calibration-distance.png){: width="400" }
+![Distance correction comparing 600 km from the odometer with 570 km from hobDrive](images/new-features/calibration-distance.webp){: width="400" }
 
 *In this example, the distance factor changes from 1 to 1.052632. The proposal stays visible as you scroll.*
 
@@ -66,7 +66,7 @@ This is the default method. For the fill-up reference, choose **All fill-ups (jo
 
 Check both the periods and the values. If the periods differ, the correction is approximate: driving conditions and distance differences may affect the comparison. For example, 8.4 L/100 km from fill-ups and 8.0 L/100 km from hobDrive produce a proposal to increase future calculated fuel use by 5%.
 
-![Average consumption comparison with a preview of the proposed fuel correction](images/new-features/calibration-fuel.png){: width="400" }
+![Average consumption comparison with a preview of the proposed fuel correction](images/new-features/calibration-fuel.webp){: width="400" }
 
 *The app selects the parameter for the current method. With MAF, reducing AFR increases calculated fuel use.*
 
