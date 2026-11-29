@@ -1,4 +1,4 @@
-- v1.9.28 (draft)
+- v1.9.28 29/11/2026
   - Vehicle Monitoring checks sensors while hobDrive receives readings. It includes built-in temperature, fuel trim and tire pressure checks, along with configurable templates for speed, charging voltage and tire pressure by vehicle load.
   - Create rules for numeric sensors with trigger and recovery thresholds and delays. Set different limits for road type, season, vehicle load or engine state. Choose a persistent warning, a pop-up or a history-only entry, and set the alert sound.
   - Diagnostics now links to active warnings and monitoring history. The history records sensor alerts and active and pending ECU codes. Open a sensor alert to see the readings, limits, duration and how it ended. On Android and iOS, pop-ups can arrive as system notifications while the app is in the background and still receiving data.
