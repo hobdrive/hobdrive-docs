@@ -145,7 +145,7 @@ The **Export XML** and **Import XML** buttons let you save or transfer a custom 
 
 **Import XML** lets you paste ready XML and apply it to the custom screen. If the XML is invalid, HobDrive shows an error and does not apply the layout.
 
-The custom screen is saved in the `user1.layout` file in HobDrive user settings. This file can be included in a normal settings backup. More about data transfer: [How do I transfer all settings or make a backup?](backups.md).
+The custom screen is saved in the `user1.layout` file in HobDrive user settings. This file can be included in a normal settings backup. More about data transfer: [How do I transfer all settings or make a backup? (Russian)](../ru/backups.md).
 
 ## How This Differs from `user.layout`
 
@@ -172,6 +172,6 @@ Recommended order:
 
 If numeric values remain visible but sensor names become almost unreadable, check custom caption-width settings. The `text-scale-coeff` attribute controls the fraction of width allocated to the caption, rather than directly scaling its font. A value of `0.1` leaves very little room; `0` can make the caption effectively invisible. Caption-size alignment within a section can also shrink neighboring captions.
 
-[Back up your settings](backups.md) before editing. In custom `user.layout` and `user.gauge` files, remove only the incorrect explicit `text-scale-coeff` overrides to restore the default behavior. Also check `text-scale-coeff-portrait` and `text-scale-coeff-landscape` if present. Preserve other settings and valid item-specific overrides.
+[Back up your settings (Russian)](../ru/backups.md) before editing. In custom `user.layout` and `user.gauge` files, remove only the incorrect explicit `text-scale-coeff` overrides to restore the default behavior. Also check `text-scale-coeff-portrait` and `text-scale-coeff-landscape` if present. Preserve other settings and valid item-specific overrides.
 
 Do not delete the layout files or trip history. Correcting these values does not require reinstalling the app or resetting all settings. If your build offers a preview, check the result before saving, including the other screen orientation.
