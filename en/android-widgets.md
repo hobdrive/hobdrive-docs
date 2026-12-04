@@ -53,6 +53,16 @@ The preview shows the widget styling before you save it. After adding the widget
 
 HobDrive validates the XML and refreshes the preview as you edit it. Leave the field empty to use the standard presentation for the selected sensor. If the editor reports an error, correct the XML before saving.
 
+### Short sensor label
+
+The `custom-description` attribute sets a custom label for an `item`. For example:
+
+```xml
+<item id="Speed" size="large" custom-description="Spd."/>
+```
+
+Keep the ID of the sensor you want to display. If the XML is already filled in, add the attribute to its existing `item` and preserve the other layout settings. This label belongs to this widget’s XML; check it in the preview before saving.
+
 See [Layout Format Specification](LAYOUT_SPEC.md) for available elements and attributes.
 
 ## Saving and Using the Widget
