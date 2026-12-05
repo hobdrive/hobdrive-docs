@@ -1,3 +1,17 @@
+- v1.9.29 06/12/2026
+  - Full backups now include profiles, settings, trips, maintenance, monitoring rules and history, chart sets, diagnostic recordings and custom ECU XML. Import a ZIP backup to restore data or move it to another device.
+  - Restore checks the archive and creates a safety copy first. Improved handling of damaged archives, large recordings and interrupted restores; backups from earlier versions remain supported.
+  - Charts now offers 14 built-in sets covering engine response, boost, fuel rail, turbo control, fuel trims, oxygen sensors, ignition, intake, EGR, DPF, warm-up and supply voltage. Each set uses sensors from the selected profile, with requested/actual pairs taken from the same ECU.
+  - Sets include explanations and a count of signals with data. Unavailable sets are identified, and the selected set is retained when reopening Charts. Edit a copy of a built-in set to customise it.
+  - Screen settings let you use a shared caption size or fit each caption to its own cell, and turn rows of gauges into columns in portrait orientation. These options apply to screens with the same name across layouts and vehicles.
+  - Fixed the Android screen settings list and saving screen names that contain special characters.
+  - First setup opens correctly on fresh installations that load bundled defaults. Fixed progress saving in Release builds; a completed or dismissed guide no longer reopens just because the adapter address is empty.
+  - Fixed release of images, effects and drawing caches when refreshing the interface. References to old gauges no longer keep retired screens in memory.
+  - On Android, OBD connections continue when another app is open or the screen is off. The ongoing notification shows connection status and offers Stop OBD. The stop choice survives a restart; ordinary Reconnect resumes the connection.
+  - Website, Google Play and RuStore Android editions now handle background OBD connections consistently. Improved Bluetooth permission requests, notifications and retention of monitoring components and USB drivers in optimised builds.
+  - Expanded the preliminary JMC Delphi Diesel E3 screens with power, temperatures, fuel, pedal channels, rail pressure and speed. Short ECU replies no longer become zero readings for guarded parameters. Calibration and vehicle applicability still require comparison with a reference scanner.
+  - Added English and Russian Geely NL3 descriptions for oxygen sensor, catalyst, intake relief valve and fuel pressure faults. Descriptions remain marked unconfirmed; applicability to a particular ECU needs verification.
+
 - v1.9.28 29/11/2026
   - Vehicle Monitoring checks sensors while hobDrive receives readings. It includes built-in temperature, fuel trim and tire pressure checks, along with configurable templates for speed, charging voltage and tire pressure by vehicle load.
   - Create rules for numeric sensors with trigger and recovery thresholds and delays. Set different limits for road type, season, vehicle load or engine state. Choose a persistent warning, a pop-up or a history-only entry, and set the alert sound.
