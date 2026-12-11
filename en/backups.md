@@ -15,9 +15,9 @@ On the new phone, you can [import a saved ZIP](#zip-transfer) or [restore from t
 
 - **A copy on this device** is a ZIP file. You can keep copies from different dates and transfer them between devices. No cloud licence is required.
 - **A full manual copy in the cloud** saves the same data on the hobDrive server under your cloud licence ID. Use it to move to a new phone without transferring a file yourself. Each new manual copy replaces the previous one for that ID.
-- **A copy from cloud analytics** is created automatically after the service builds a report from uploaded data. It is stored separately and can recover settings, vehicle profiles, fill-ups and cumulative readings that reached the service. It leaves out raw trip and sensor recordings. Choose a full copy if you want to take those recordings with you. [Set up cloud analytics](statistics.md)
+- **A copy from cloud analytics** is created automatically after the service builds a report from uploaded data. It is stored separately and can recover settings, vehicle profiles, fill-ups and cumulative readings that reached the service. Choose a full copy to transfer raw trip and sensor recordings or a screen created with the built-in editor. [Set up cloud analytics](statistics.md)
 
-If you created a screen with the built-in editor, use **Export XML** to save it separately before changing phones. Use **Import XML** to bring it back on the new phone. [Main screen settings](screen-settings.md)
+To transfer **Your Screen**, update hobDrive on both devices and create a new full backup on the old phone. A local ZIP or a full manual cloud backup preserves the screen title, grid, selected sensors and gauge appearance. [Main screen settings](screen-settings.md)
 
 ## Save a ZIP and move it to another phone
 {: #zip-transfer }
@@ -63,7 +63,7 @@ To restore a copy already saved on this phone, choose its date under **On this d
 
 ### Confirm the restore
 
-Tap **Restore this copy**, then **Replace data and restore**. hobDrive checks the archive and saves a safety copy of your current data. Data in the archive replaces matching data on the device. Backups from earlier versions can restore the items they originally contained.
+Tap **Restore this copy**, then **Replace data and restore**. hobDrive checks the archive and saves a safety copy of your current data, including your custom screen. Data in the archive replaces matching data on the device. If an older ZIP lacks the editor screen file, hobDrive keeps the layout already on the phone.
 
 Wait for the completion message and reopen hobDrive if prompted. To return to the state just before the restore, open **On this device**, select the **Safety copy** with the corresponding time and restore it in the same way.
 
@@ -73,7 +73,7 @@ To copy individual files by hand, close hobDrive first and keep the original fil
 
 - `config.xml` holds the main settings, `user.vehicles` the vehicle profiles and `persistent.data` the cumulative readings.
 - `user.events` holds fill-ups and events, including completed maintenance. `user.service-plans` holds maintenance plans.
-- `user.gauge` holds gauge settings and `user.layout` holds hand-written screens. The built-in screen editor saves its layout separately in `user1.layout`. The full backup omits this top-level file.
+- `user1.layout` holds the screen from the built-in editor, `user.layout` holds hand-written screens and `user.gauge` holds gauge settings. A full backup includes all three files when present in the user folder.
 - `track/`, `track0/`, `track1/` and other numbered folders hold raw trip recordings. `track_gen/` holds generated statistics. You can rebuild the report from restored recordings.
 - `monitoring/` and `monitoring.sqlite` hold monitoring rules and history. `diag-charts/` holds chart sets and diagnostic recordings. `user.ecuxml` is the custom ECU definition. ZIP backups created by the app are in `backups/`.
 
