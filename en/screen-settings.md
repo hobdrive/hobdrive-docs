@@ -145,7 +145,7 @@ The **Export XML** and **Import XML** buttons let you save or transfer a custom 
 
 **Import XML** lets you paste ready XML and apply it to the custom screen. If the XML is invalid, HobDrive shows an error and does not apply the layout.
 
-The custom screen is saved in the `user1.layout` file in HobDrive user settings. This file can be included in a normal settings backup. More about data transfer: [How do I transfer all settings or make a backup?](backups.md).
+hobDrive saves the editor screen in the top-level `user1.layout` file, which the full backup omits. Use **Export XML** and **Import XML** to move the screen to the new device, or copy the file by hand. [Backups and moving to a new device](backups.md)
 
 ## How This Differs from `user.layout`
 

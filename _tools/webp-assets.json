@@ -6,6 +6,46 @@
   "lossless": false,
   "images": [
     {
+      "path": "en/images/backups/cloud.webp",
+      "source": "en/images/backups/cloud.png",
+      "source_bytes": 91449,
+      "bytes": 20056,
+      "width": 830,
+      "height": 680,
+      "sha256": "ec07b7e46e747e8d90313e0ab84d2ea4a717f4e9d1b253d64c516b1fcd4eb16e",
+      "source_sha256": "39e7221b00c3f35bd6eaa8fd9e6d052ed147e63b354bb97f05a1d079fdbfa52d"
+    },
+    {
+      "path": "en/images/backups/contents.webp",
+      "source": "en/images/backups/contents.png",
+      "source_bytes": 128381,
+      "bytes": 27582,
+      "width": 800,
+      "height": 1052,
+      "sha256": "ca87a1273ae44e8fb56c845cdc3503626f31d25f60d4f46d9c992ae74f363351",
+      "source_sha256": "b988389d8db6944980477657692c10401b3d4ae5ff08ec3fd54872973738d5a5"
+    },
+    {
+      "path": "en/images/backups/local.webp",
+      "source": "en/images/backups/local.png",
+      "source_bytes": 104426,
+      "bytes": 21508,
+      "width": 830,
+      "height": 766,
+      "sha256": "926adfb4421efd119bc8efa16c60d6d331230121f2c30a70d2912585db4d6eaf",
+      "source_sha256": "c70e962029872336490629de2f5d1f2c54e7835657f6ef344a51c799120dde4b"
+    },
+    {
+      "path": "en/images/backups/sources.webp",
+      "source": "en/images/backups/sources.png",
+      "source_bytes": 79857,
+      "bytes": 17852,
+      "width": 880,
+      "height": 574,
+      "sha256": "144396d6d87dd8fd3348407903f208507e5792d94f8d1ce01fd40714648232fc",
+      "source_sha256": "7451a9858b81080841a90c0456071b9c02c9f22cf639967ac706751f5c128c32"
+    },
+    {
       "path": "en/images/developer-options.webp",
       "source": "en/images/developer-options.png",
       "source_bytes": 19469,
@@ -574,6 +614,46 @@
       "height": 138,
       "sha256": "ecee7ca0bec9de547938f5ee7290910fb344dd8e91ad8ea62ff631ba44b48df3",
       "source_sha256": "18cc780742a9ef37b5763283c121f1840d96bfb7be9c40241258b832d14ad98d"
+    },
+    {
+      "path": "ru/images/backups/cloud.webp",
+      "source": "ru/images/backups/cloud.png",
+      "source_bytes": 97127,
+      "bytes": 21852,
+      "width": 830,
+      "height": 680,
+      "sha256": "91055824ec9bac6c3cdf7c4bfa2a93b8b7a9cf6e8de5a1fad13b1135a9a2cb38",
+      "source_sha256": "d3d21656d4ac7ba13e63a8af9f9a70af53a3bfaeb4c45b76956b7db30e5a837c"
+    },
+    {
+      "path": "ru/images/backups/contents.webp",
+      "source": "ru/images/backups/contents.png",
+      "source_bytes": 154067,
+      "bytes": 32544,
+      "width": 800,
+      "height": 1052,
+      "sha256": "1cbb90a12f807d0f0e360b03e81545ceaff608dbe67214234ccdeb5eedc9d27d",
+      "source_sha256": "dc7886d2eeda99ee624bd51fca9d0d013caa7d0db9700ff54916fa940fed3f11"
+    },
+    {
+      "path": "ru/images/backups/local.webp",
+      "source": "ru/images/backups/local.png",
+      "source_bytes": 120200,
+      "bytes": 25516,
+      "width": 830,
+      "height": 766,
+      "sha256": "445e1f20e786d4870c9d5fb4bc43d3419770522ff67691203373f62d52d36524",
+      "source_sha256": "cf831098009f05d9d8a7e376202d4f96577e0f7ee72db75b524d7dd0d2708484"
+    },
+    {
+      "path": "ru/images/backups/sources.webp",
+      "source": "ru/images/backups/sources.png",
+      "source_bytes": 90360,
+      "bytes": 20076,
+      "width": 880,
+      "height": 574,
+      "sha256": "3fe941cfddb3d346fae31d6ae53a387918ba3f065984407b0cccfe76df371894",
+      "source_sha256": "b715ae59b6975d2d3eb63dc5238ff862999064920ed18877d967fe598cf61d68"
     },
     {
       "path": "ru/images/image02.webp",

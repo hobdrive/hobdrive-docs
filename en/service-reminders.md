@@ -110,4 +110,4 @@ Date-based reminders can be scheduled in advance. A mileage-only reminder is rec
 - Mileage calculation requires a current odometer; without it, only a date interval can continue working.
 - After real maintenance, use **Done**, not **Skip**, so the journal keeps the full record, cost, and notes.
 
-Service plans and the maintenance journal are part of HobDrive user data and are included in backups. See [Data Management, Backups, and Cloud](user-manual.md#data-management-backups-and-cloud).
+Full backups include service plans and the maintenance journal. [Backups and moving to a new device](backups.md)

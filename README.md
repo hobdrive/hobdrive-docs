@@ -28,6 +28,8 @@
 
 [Trip Statistics and Online Analytics](en/statistics.md)
 
+[Backups and moving to a new device](en/backups.md)
+
 ## Visuals
 
 [Main Screen Settings](en/screen-settings.md)

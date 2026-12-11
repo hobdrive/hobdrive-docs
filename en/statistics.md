@@ -42,16 +42,13 @@ The local report does not require a cloud subscription. Features that require se
 
 ## Enabling Cloud Analytics
 
-1. Open **Settings → Data and Backups**.
-2. Enable **Store Data in Cloud** and accept the data-transfer notice.
-3. Under **What data to upload to the cloud?**, select the required scope. For a complete report with routes and comparison analytics, use **All Data (Settings, Sensor Data, Location)**. **Settings Only** does not upload trip history for analytics.
-4. If you have a separate cloud license, enter its **License ID**.
-5. Select the **Cloud upload interval**. The app will not allow a frequency higher than the current license permits.
-6. Tap **Check Subscription** and confirm that it is active.
-7. Tap **Sync Now** for the initial upload and wait for **Synchronized**.
-8. Tap **Open Hobdrive Analytics**.
+1. Open **Settings → Cloud analytics** under **Data Management**.
+2. Under **Licence and subscription**, check the cloud licence ID and tap **Check subscription** to verify access to analytics.
+3. Go back to **Cloud analytics** and turn on **Send data**. Read the notice about sending settings, sensor recordings and location, then tap **Allow and enable**.
+4. Choose the **Upload interval**. If the licence sets a longer minimum interval, the page shows the limit.
+5. Tap **Send now** and wait for **Data uploaded**. Tap **Open hobDrive Analytics** to view the report.
 
-Uploaded data can include location and vehicle parameters. Choose the upload scope deliberately. Contact HobDrive support if you need all server-side data to be deleted.
+Contact hobDrive support if you need all server-side data to be deleted.
 
 ## Navigating the Online Report
 
@@ -123,11 +120,10 @@ The source table below the charts can be searched, sorted, and paged. Totals rec
 
 ## If New Trips Do Not Appear
 
-- In **Data and Backups**, check **Cloud Status**, the subscription, and any upload-frequency limit.
-- Tap **Sync Now** and wait for completion.
-- Make sure the upload scope is not **Settings Only**.
+- In **Settings → Cloud analytics**, check that **Send data** is on. Check the last upload, the subscription and any upload-frequency limit.
+- Tap **Send now** when available and wait for completion.
 - For routes, check location permission and **Location Logging**.
 - For comparisons, collect several trips and make sure distance, time, and fuel values are being recorded.
 - Confirm that you opened the report for the correct license ID. Contact support if the analytics link does not open.
 
-Cloud synchronization does not replace a backup of settings and user files. See [Data Management, Backups, and Cloud](user-manual.md#data-management-backups-and-cloud).
+After generating a report, the service saves a recovery copy of the uploaded settings and application state. To transfer raw trip recordings as well, make a full copy in **Settings → Backups**. [Backups and moving to a new device](backups.md)

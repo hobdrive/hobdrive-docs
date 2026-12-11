@@ -92,4 +92,4 @@ Local logs do not require cloud uploads. Online analytics requires synchronizati
 
 **Record missing trip** lets you add the missing distance and an estimate of fuel consumed. It does not recreate sensor readings, the route, or driving conditions. Use a new, fully recorded section when calculating calibration factors.
 
-Make regular [backups](user-manual.md#data-management-backups-and-cloud) to protect your records and settings.
+Make regular copies to protect your records and settings. [Backups and moving to a new device](backups.md)

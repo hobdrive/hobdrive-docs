@@ -6,7 +6,7 @@
 
 HobDrive is an onboard computer and diagnostic platform for your vehicle. It works through an OBD-II adapter and the device's GPS/sensors. This version of the manual focuses on modern mobile platforms: Android and iOS, including CarPlay.
 
-Screenshots were captured on an Android emulator with demo data. Readings and system controls may differ on your device.
+The screenshots show sample data on an Android emulator and, in the backups section, in the Mac Catalyst build. Readings and system controls may differ on your device.
 
 ## Table of Contents
 {:.no_toc}
@@ -24,7 +24,7 @@ More detailed technical material has been moved into separate knowledge base art
 - Screens and interface setup: [Control center](control-center.md), [Main Screen Settings](screen-settings.md), [Layouts, Screens, and DashKits](layouts.md), [Layout language specification](LAYOUT_SPEC.md), [Dynamic expressions](dynamic-expr.md), [Dynamic expressions: core syntax](dynamic-expr-core.md).
 - Trips, service, and reports: [Trips and expenses](trips-and-expenses.md), [Service intervals and reminders](service-reminders.md), [Trip statistics and online analytics](statistics.md).
 - Diagnostics: [Sensor charts and session recording](charts.md), [Vehicle monitoring](monitoring.md).
-- Data and support: [Backups and settings migration (Russian)](../ru/backups.md), [How to report a problem (Russian)](../ru/problems.md), [Licensing (Russian)](../ru/licensing.md).
+- Data and support: [Backups and moving to a new device](backups.md), [How to report a problem (Russian)](../ru/problems.md), [Licensing (Russian)](../ru/licensing.md).
 - Android: [Home-screen widgets](android-widgets.md).
 - iOS/CarPlay: [Automated launch via Shortcuts](carplay-shortcut.md).
 
@@ -373,19 +373,13 @@ HUD mode hides unnecessary interface elements and prepares the image for project
 
 ## Data Management, Backups, and Cloud
 
-In the **Data Management** dialog you can access:
+Before changing phones, open **Settings → Backups** and create a full copy on the device or in the cloud. You can share a local copy as a ZIP and import it on the new phone. On first launch with an empty profile, hobDrive offers cloud copies it finds for the same licence ID. Check the contents before confirming the restore. [Backups and moving to a new device](backups.md)
 
-- backup creation
-- restoration
-- background cloud upload
-- upload frequency settings
-- deletion of old data
+![Cloud restore screen offering a full manual copy and a copy from analytics](images/backups/sources.webp){: width="415" }
 
-Recommendation: enable regular backups, especially before switching devices or testing new DashKits.
+*Choose the full manual copy to bring your saved trip recordings to the new device.*
 
-For details on files, migration, and restoration: [How to migrate settings or make a backup (Russian)](../ru/backups.md).
-
-For setup, comparison analytics, and fueling/expense charts: [Trip Statistics and Online Analytics](statistics.md).
+In **Settings → Cloud analytics** you can schedule uploads for online trip reports. After generating a report, the service saves a separate recovery copy of the uploaded settings and application state. [Trip statistics and online analytics](statistics.md)
 
 ## DashKits, Themes, and Extensibility
 
