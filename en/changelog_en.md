@@ -1,3 +1,12 @@
+- v1.9.30 12/12/2026
+  - First setup now lets you choose the vehicle profile and units directly and remembers completed steps. Back closes Charts in one press, and the Control Center editor opens the screen you are viewing.
+  - Backups now lists the full manual cloud copy and the cloud analytics copy alongside backups on this device. You can check availability and retry the list after a connection error.
+  - You can restore just the missing trip records from a backup that contains them. Existing trips and settings are kept, and the local report is refreshed. After a successful upload, the retention period applies to detailed sensor readings. Trip totals and recorded routes stay on the device.
+  - Full device backups and manual cloud backups now include the screen you created in the editor. Restoring an older archive that lacks the screen keeps the current layout.
+  - Added a preliminary passive J1939/FMS profile for the DAF XF Euro 6. It reads signals the vehicle already broadcasts. Available readings depend on the equipment. The profile has been tested with recordings and awaits verification on a vehicle.
+  - Corrected the atmospheric pressure scale for SsangYong D20DT/D27DT Euro 3, which also affects relative boost. The JMC Delphi Diesel E3 profile handles short responses and displays air and voltage readings more reliably. Added descriptions for Geely NL3 injector circuit, fuel metering valve and misfire codes. Their applicability to individual ECUs still needs verification.
+  - Updated interface translations and the standard OBD-II fault code dictionary. The Android website build respects the setting to disable automatic update checks. Fixed how the RuStore build handles a head unit reopening the app.
+
 - v1.9.29 06/12/2026
   - Full backups now include profiles, settings, trips, maintenance, monitoring rules and history, chart sets, diagnostic recordings and custom ECU XML. Import a ZIP backup to restore data or move it to another device.
   - Restore checks the archive and creates a safety copy first. Improved handling of damaged archives, large recordings and interrupted restores; backups from earlier versions remain supported.

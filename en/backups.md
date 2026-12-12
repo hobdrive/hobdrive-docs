@@ -19,7 +19,7 @@ On the new phone, you can [import a saved ZIP](#zip-transfer) or [restore from t
 
 **Moving Your Screen from hobDrive 1.9.29.** On the old phone, open **Your Screen → Export XML** and save the exported text. On the new phone, open **Import XML** in the same editor and paste the text. Version 1.9.29 stores this screen separately from its local and cloud backups. [Main screen settings](screen-settings.md)
 
-If both devices support backing up the editor screen, a new full backup on the old phone will transfer its title, grid, sensors and gauge appearance. To check a local ZIP, look for `user1.layout` at the top level. Keep the exported XML until you see your screen on the new phone.
+From version 1.9.30, a full backup also includes the screen you created in the editor. Update both devices to 1.9.30 or later and create a fresh backup on the old phone. In a local ZIP, look for `user1.layout` at the top level. Restoring an older archive without this file keeps your current screen.
 
 ## Save a ZIP and move it to another phone
 {: #zip-transfer }
@@ -36,11 +36,11 @@ If both devices support backing up the editor screen, a new full backup on the o
 
 On the old phone, scroll down the **Backups** page to **In the cloud**. Tap **Create a cloud copy**, confirm replacement of the previous manual copy and wait for **“A full manual copy was saved in the cloud.”** Cloud backup access is sufficient. You can leave automatic analytics uploads turned off.
 
-If you see **Set up cloud access** in place of the create and restore buttons, open it and check the **Cloud licence ID**. If an ID is already in use, tap the licence status below the cloud buttons to see it. If the new phone shows a different ID, choose **Enter a different licence ID**, enter the ID from the old phone and tap **Apply ID**.
+If **Set up cloud access** appears, open it and check the **Cloud licence ID**. If an ID is already in use, tap the licence status on the Backups page. Use the same ID on both phones to transfer a cloud backup.
 
 ![Cloud section with create and restore buttons and access to the licence settings](images/backups/cloud.webp){: width="415" }
 
-*Use “Create a cloud copy” on the device with the data you want to keep. On the new phone, choose “Restore from the cloud”.*
+*The screenshot shows version 1.9.29. From 1.9.30, open cloud copies directly on the Backups page.*
 
 ## Restore from the cloud on first launch
 {: #first-launch }
@@ -53,7 +53,7 @@ Choose a source. When both are available, **Full manual copy** is marked **Recom
 
 *This example shows both sources. The app lists only the copies it finds.*
 
-To decide later, use **Back**. If the prompt did not appear or you already have trips on the device, open **Settings → Backups → Restore from the cloud**. When only one archive is found here, its details open directly. If no copies are found, check the internet connection and the licence ID used on the old phone. If you have the ZIP, you can import it offline.
+To decide later, use **Back**. Open **Settings → Backups** and select an entry under **In the cloud** when you are ready. If the connection fails, tap **Try again**. If the list is empty, check the licence ID from the old phone. You can import a saved ZIP offline.
 
 ## Check the backup contents
 
@@ -62,6 +62,8 @@ To restore a copy already saved on this phone, choose its date under **On this d
 ![Local backup details showing the last trip, mileage, restore button and sharing option](images/backups/contents.webp){: width="400" }
 
 *In this example, the total distance of 16,879 km helps identify the vehicle. “Share the file” is available for local copies.*
+
+To recover just the history, open a backup that contains trip data and tap **Restore trip history only**. hobDrive adds the missing records and updates the local report. Your existing trips and settings are kept.
 
 ### Confirm the restore
 
