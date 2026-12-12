@@ -145,7 +145,7 @@ The **Export XML** and **Import XML** buttons let you save or transfer a custom 
 
 **Import XML** lets you paste ready XML and apply it to the custom screen. If the XML is invalid, HobDrive shows an error and does not apply the layout.
 
-When changing phones, update hobDrive on both devices and create a new full backup on the old phone. It transfers the editor screen along with your gauge settings. [Backups and moving to a new device](backups.md)
+When moving from hobDrive 1.9.29, use **Export XML** on the old phone and **Import XML** on the new phone. To transfer the screen in a full backup, both devices must support the editor's `user1.layout` file in the backup. [Backups and moving to a new device](backups.md)
 
 ## How This Differs from `user.layout`
 
